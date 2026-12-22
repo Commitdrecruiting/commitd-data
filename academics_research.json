@@ -909,5 +909,68 @@
   "aid": "Check the school site",
   "src": "https://dom.edu/sites/default/files/2025-02/EMM_Dominican%20_University_Admission_Policy_2025.pdf",
   "checked": "Dec 22, 2026"
+ },
+ "Elmhurst University": {
+  "gpa": "No set minimum. Grades and course rigor in your major count most. Test-optional (essay instead)",
+  "app": "Early Action Nov 15 (apply by Nov 1 for an extra $500/year). Rolling after",
+  "aid": "Check the school site",
+  "src": "https://www.elmhurst.edu/admission/first-year-students/how-to-apply/",
+  "checked": "Dec 22, 2026"
+ },
+ "Lewis University": {
+  "gpa": "Holistic review. Test-optional (personal statement or graded paper instead)",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://www.lewisu.edu/admissions/undergraduate/test-optional.htm",
+  "checked": "Dec 22, 2026"
+ },
+ "Lane College": {
+  "gpa": "High school diploma with 16 credits. ACT/SAT optional",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://www.lanecollege.edu/admissions/freshman",
+  "checked": "Dec 22, 2026"
+ },
+ "Lincoln Memorial University": {
+  "gpa": "3.2 GPA for regular admission. ACT/SAT required. Under 2.4 joins the Cornerstone support program",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://www.lmunet.edu/undergraduate-admissions/admission-criteria",
+  "checked": "Dec 22, 2026"
+ },
+ "Oklahoma Christian University": {
+  "gpa": "Test-optional. Some applicants get extra review or a support pathway",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://www.oc.edu/admissions/admission-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Southern Nazarene University": {
+  "gpa": "6-semester transcript needed. Tests optional (may matter for top scholarships)",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://www.snu.edu/undergraduate-admissions/",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Dubuque": {
+  "gpa": "Application, transcript and ACT/SAT. Decision within about a week",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/school/university-dubuque",
+  "checked": "Dec 22, 2026"
+ },
+ "Upper Iowa University": {
+  "gpa": "ACT or SAT needed only if GPA is below 2.4",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://uiu.edu/counselors/",
+  "checked": "Dec 22, 2026"
+ },
+ "Westminster College (Missouri)": {
+  "gpa": "Unofficial transcript (6+ semesters). Tests optional",
+  "app": "Check the school site",
+  "aid": "FAFSA by Feb 1 for an extra $1,000",
+  "src": "https://www.wcmo.edu/apply.html",
+  "checked": "Dec 22, 2026"
  }
 }
