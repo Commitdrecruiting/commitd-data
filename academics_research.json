@@ -1,0 +1,143 @@
+{
+ "University of Missouri": {
+  "gpa": "No single minimum. Admission uses a core-GPA or class-rank scale with test scores, or a test-optional review",
+  "app": "Rolling admission",
+  "aid": "Check the school site",
+  "src": "https://admissions.missouri.edu/apply-freshmen/admission-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Kansas State University": {
+  "gpa": "Assured with a 3.25 GPA, or ACT 21 / SAT 1060 (test-optional)",
+  "app": "Rolling. Priority date Dec 1 for admission and scholarships",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://www.k-state.edu/admissions/apply/deadlines.html",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Central Missouri": {
+  "gpa": "Every application reviewed individually. Test-optional",
+  "app": "Rolling. Scholarship Finder priority Feb 1",
+  "aid": "FAFSA by Missouri's state priority date (early Feb) for UCM grants",
+  "src": "https://ucmo.edu/future-students/admissions/requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Washington University in St. Louis": {
+  "gpa": "No minimum. Highly selective",
+  "app": "Opens Aug 1. Early Action and Early Decision I: Nov 2. Early Decision II and Regular: Jan 4",
+  "aid": "FAFSA + CSS Profile: Nov 17 for early rounds; later rounds on the site",
+  "src": "https://admissions.washu.edu/how-to-apply/first-year-us-applicants/",
+  "checked": "Dec 22, 2026"
+ },
+ "Park University": {
+  "gpa": "No minimum published for U.S. first-year students",
+  "app": "Rolling. Scholarship priority Nov 1",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/park-university",
+  "checked": "Dec 22, 2026"
+ },
+ "Missouri State University": {
+  "gpa": "A 3.0+ GPA meets the requirement. Below that, a GPA and class-rank scale applies. Test-optional",
+  "app": "Rolling. Scholarship priority Dec 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://www.missouristate.edu/Admissions/AdmissionsViewbook/apply.htm",
+  "checked": "Dec 22, 2026"
+ },
+ "Wichita State University": {
+  "gpa": "Assured with a 2.25 unweighted GPA, or ACT 21 / SAT 1060 (test-optional)",
+  "app": "Rolling admission",
+  "aid": "FAFSA by Apr 1 for priority (Shocker Promise)",
+  "src": "https://wichita.edu/Requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Creighton University": {
+  "gpa": "No minimum published",
+  "app": "Opens Aug 1. Early Action Nov 1. Priority (scholarships) Dec 1. Rolling after",
+  "aid": "FAFSA priority Jan 15",
+  "src": "https://www.creighton.edu/admission-aid/undergraduate/how-to-apply/application-deadlines",
+  "checked": "Dec 22, 2026"
+ },
+ "Oklahoma State University": {
+  "gpa": "Assured with a 3.0 GPA + top 33% class rank, a 3.0 core GPA, or ACT 24 / SAT 1160",
+  "app": "Rolling. Scholarships: Nov 1 early, Feb 1 priority",
+  "aid": "File the FAFSA early. State grants go first come, first served",
+  "src": "https://go.okstate.edu/admissions/freshman/dates-deadlines.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Vanderbilt University": {
+  "gpa": "No minimum. Highly selective. Test-optional for fall 2026 and 2027",
+  "app": "Early Decision I: Nov 1. Early Decision II and Regular: Jan 1. Merit scholarship application Dec 1",
+  "aid": "CSS Profile + FAFSA: Nov 1 (ED I), Jan 2 (ED II), Feb 1 (Regular)",
+  "src": "https://admissions.vanderbilt.edu/apply/",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Arkansas": {
+  "gpa": "Test-optional with a 3.20+ GPA. Below that, GPA plus a test score",
+  "app": "Opens in July. Priority Nov 1. Scholarship application Nov 15. Final Aug 1",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://admissions.uark.edu/apply/high-school-counselors.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Pittsburg State University": {
+  "gpa": "Assured with a 2.25 GPA or ACT 21",
+  "app": "Rolling. Scholarship priority Feb 1",
+  "aid": "Check the school site",
+  "src": "https://pittstate.edu/admission/undergraduate/first-year-students.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Washburn University": {
+  "gpa": "Admitted with a 2.0 GPA. 3.0+ earns an automatic merit scholarship",
+  "app": "Rolling (apply anytime)",
+  "aid": "FAFSA and scholarship priority Mar 1",
+  "src": "https://www.washburn.edu/apply",
+  "test": "Not required",
+  "checked": "Dec 22, 2026"
+ },
+ "Fort Hays State University": {
+  "gpa": "Assured with a 2.25 GPA, ACT 21, or top-third class rank",
+  "app": "Rolling. Scholarship application: priority Nov 15, final Feb 15",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://fhsu.edu/finaid/scholarships",
+  "checked": "Dec 22, 2026"
+ },
+ "Truman State University": {
+  "gpa": "Holistic review. Automatic admission at TruMerit levels (for example, 2.7 GPA + ACT 27)",
+  "app": "Rolling. Apply by Dec 1 for competitive scholarships",
+  "aid": "Check the school site",
+  "src": "https://www.truman.edu/admission-cost/cost-aid/scholarships/competitive-scholarships/",
+  "checked": "Dec 22, 2026"
+ },
+ "Harding University": {
+  "gpa": "No minimum published. ACT/SAT required",
+  "app": "Rolling. Priority commitment period Oct 1 to Mar 15",
+  "aid": "Check the school site",
+  "src": "https://www.harding.edu/admissions/apply-undergrad",
+  "checked": "Dec 22, 2026"
+ },
+ "Central College": {
+  "gpa": "No minimum published. Test-optional",
+  "app": "Rolling. Final deadline Aug 1",
+  "aid": "Check the school site",
+  "src": "https://bigfuture.collegeboard.org/colleges/central-college/admissions",
+  "checked": "Dec 22, 2026"
+ },
+ "Rhodes College": {
+  "gpa": "No minimum. Holistic review. Test-optional",
+  "app": "Early Decision I Nov 1. Early Action Nov 15. Early Decision II Jan 15. Regular: January (check the site)",
+  "aid": "FAFSA: Nov 1 (ED I), Nov 15 (EA), Jan 31 (Regular). Merit scholarship priority Dec 1",
+  "src": "https://www.rhodes.edu/new-financial-aid/first-year",
+  "checked": "Dec 22, 2026"
+ },
+ "Grinnell College": {
+  "gpa": "No minimum. Highly selective. Test-optional",
+  "app": "Early Decision I Nov 15. Early Decision II Jan 5. Regular Jan 15",
+  "aid": "CSS Profile + FAFSA by your application deadline",
+  "src": "https://grinnell.edu/node/5392",
+  "checked": "Dec 22, 2026"
+ },
+ "Webster University": {
+  "gpa": "Every application reviewed individually. Test-optional",
+  "app": "Rolling. Feb 1 priority for scholarships",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://webster.edu/catalog/current/undergraduate-catalog/admission.html",
+  "checked": "Dec 22, 2026"
+ }
+}

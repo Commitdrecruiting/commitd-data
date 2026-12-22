@@ -1,0 +1,43 @@
+name: Academics & Cost Dashboard update
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # daily, about 7:17 AM Central (after the baseball library update)
+  push:
+    paths:
+      - schools.json
+      - academics_research.json
+      - academics_ids.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: academics
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build academics.json from federal data
+        env:
+          SCORECARD_KEY: ${{ secrets.SCORECARD_KEY }}
+        run: python3 tools/build_academics_json.py
+      - name: Save changes
+        run: |
+          git config user.name "Commitd"
+          git config user.email "commitdrecruiting@gmail.com"
+          git add academics.json academics_ids.json
+          [ -f academics_review.txt ] && git add academics_review.txt
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Academics update $(date -u +%Y-%m-%d)"
+            git push
+          fi
