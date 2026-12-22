@@ -489,5 +489,201 @@
   "aid": "FAFSA priority May 1",
   "src": "https://educate.iowa.gov/higher-ed/financial-aid/college-priority-deadlines",
   "checked": "Dec 22, 2026"
+ },
+ "University of Illinois": {
+  "gpa": "No minimum. Selective by major. Test-optional",
+  "app": "Opens Sep 1. Early Action Nov 1. Regular Jan 5",
+  "aid": "Check the school site",
+  "src": "https://admissions.illinois.edu/",
+  "checked": "Dec 22, 2026"
+ },
+ "Illinois State University": {
+  "gpa": "No minimum. Admitted students' middle GPA about 3.3-4.0. Test-optional",
+  "app": "Opens Aug 1. Priority Nov 1 (scholarships and major)",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/illinois-state-university",
+  "checked": "Dec 22, 2026"
+ },
+ "Northern Illinois University": {
+  "gpa": "Guaranteed with a 3.0 GPA. Tests not used for admission",
+  "app": "Rolling. Merit scholarship priority Dec 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://www.niu.edu/financial-aid/grants/huskie-pledge/faq.shtml",
+  "checked": "Dec 22, 2026"
+ },
+ "Southern Illinois University": {
+  "gpa": "Automatic with a 2.75 GPA or ACT 23",
+  "app": "Preferred deadline Dec 1. After May 1, case by case",
+  "aid": "Check the school site",
+  "src": "https://catalog.siu.edu/admissions/freshman-admission.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Southern Illinois University Edwardsville": {
+  "gpa": "2.6 GPA, or 2.0-2.59 with ACT 19 / SAT 990",
+  "app": "Priority Nov 15. Final May 1",
+  "aid": "Check the school site",
+  "src": "https://www.siue.edu/academics/undergraduate/policies/index.shtml",
+  "checked": "Dec 22, 2026"
+ },
+ "Eastern Illinois University": {
+  "gpa": "Guaranteed with a 2.8 GPA (test-optional), or 2.5 GPA + ACT 18 / SAT 960",
+  "app": "Rolling (no deadline)",
+  "aid": "Check the school site",
+  "src": "https://transfer.eiu.edu/admissions/admissions_requirements.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Western Illinois University": {
+  "gpa": "Admitted with a 2.75 GPA. Test-optional",
+  "app": "Rolling. Apply by Aug 1 for fall. President's Scholarship Dec 1",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/western-illinois-university",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Illinois Chicago": {
+  "gpa": "Each college sets its own criteria",
+  "app": "Early Action Nov 3 (also scholarship priority). Regular Decision rolling",
+  "aid": "FAFSA priority Mar 15",
+  "src": "https://admissions.uic.edu/undergraduate/requirements-deadlines/first-year-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Bradley University": {
+  "gpa": "No set minimum. Test-free",
+  "app": "Rolling. Early Action Nov 1 (best for scholarships). Regular to Feb 1",
+  "aid": "Check the school site",
+  "src": "https://bradley.edu/admissions/freshman/apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Northwestern University": {
+  "gpa": "No minimum. Very selective. Test-optional",
+  "app": "Early Decision Nov 1. Regular Decision Jan 4",
+  "aid": "ED: CSS Profile Dec 1. RD: aid forms Feb 1",
+  "src": "https://admissions.northwestern.edu/apply/application-options.html",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Chicago": {
+  "gpa": "No minimum. Very selective. Test-optional",
+  "app": "Early Action and Early Decision I Nov 1. Early Decision II and Regular Jan 6",
+  "aid": "Aid documents Nov 15 (early) or Feb 15 (regular)",
+  "src": "https://collegeadmissions.uchicago.edu/apply/first-year-applicants",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Illinois Springfield": {
+  "gpa": "Holistic review (about 2.5 and up typical)",
+  "app": "Opens Sep 1. Rolling. Dec 1 for priority scholarships",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/university-illinois-springfield",
+  "checked": "Dec 22, 2026"
+ },
+ "McKendree University": {
+  "gpa": "Holistic. Tests optional with a 3.0 GPA",
+  "app": "Rolling. Decisions start Sep 15",
+  "aid": "FAFSA priority Mar 1",
+  "src": "https://www.mckendree.edu/foradmitted/",
+  "checked": "Dec 22, 2026"
+ },
+ "Augustana College": {
+  "gpa": "No set minimum. Test-optional",
+  "app": "Early Decision and Early Action Nov 1. Regular Apr 1",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/school/augustana-college-illinois",
+  "checked": "Dec 22, 2026"
+ },
+ "Illinois Wesleyan University": {
+  "gpa": "No set minimum. Test-optional",
+  "app": "Early Action I Nov 15. Early Action II Dec 15. Regular Feb 1 (later apps accepted)",
+  "aid": "Check the school site",
+  "src": "https://www.iwu.edu/apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Wheaton College (Illinois)": {
+  "gpa": "No set minimum. Selective. Test-optional",
+  "app": "Early Action I Oct 15. Early Action II Nov 15. Regular Jan 15 and Feb 15",
+  "aid": "Aid priority Nov 15 for Early Action",
+  "src": "https://www.wheaton.edu/about-wheaton/why-wheaton/college-profile/admissions",
+  "checked": "Dec 22, 2026"
+ },
+ "Knox College": {
+  "gpa": "No set minimum. Test-optional",
+  "app": "Early Decision and Early Action I Nov 1. Early Action II Dec 1. Regular Jan 15",
+  "aid": "Aid application by your apply-by date. Illinois residents by Nov 1 (MAP Grant)",
+  "src": "https://www.knox.edu/admission/cost-and-financial-aid/how-to-apply-for-financial-aid",
+  "checked": "Dec 22, 2026"
+ },
+ "North Central College": {
+  "gpa": "No set minimum. Test-optional. Merit based on GPA",
+  "app": "Rolling. Decision in about 10 business days",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/north-central-college",
+  "checked": "Dec 22, 2026"
+ },
+ "Millikin University": {
+  "gpa": "Test-optional. Under 2.75 unweighted GPA needs 2 letters and an interview",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://millikin.edu/application-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Monmouth College": {
+  "gpa": "Check the school site",
+  "app": "Early Action Nov 15. Regular Apr 1 (rolling)",
+  "aid": "Check the school site",
+  "src": "https://bigfuture.collegeboard.org/colleges/monmouth-college/admissions",
+  "checked": "Dec 22, 2026"
+ },
+ "Illinois College": {
+  "gpa": "Holistic. Tests considered if sent",
+  "app": "Early Action Dec 1. Rolling after that",
+  "aid": "Check the school site",
+  "src": "https://collegexpress.com/college/illinois-college/1100752/details",
+  "checked": "Dec 22, 2026"
+ },
+ "Quincy University": {
+  "gpa": "Test-optional (writing sample if no test)",
+  "app": "Priority Nov 1. Regular rounds through Mar 15. Rolling after",
+  "aid": "Check the school site",
+  "src": "https://www.quincy.edu/wp-content/uploads/2025/09/QU-Freshman-Road-Piece_2025.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Aurora University": {
+  "gpa": "Reviewed one by one. Test-optional",
+  "app": "Priority Nov 15 (decision in about 2 business days)",
+  "aid": "Check the school site",
+  "src": "https://aurora.edu/admission/apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Benedictine University": {
+  "gpa": "2.5 GPA and ACT 21 / SAT 1060 (catalog guide)",
+  "app": "Rolling (no deadline)",
+  "aid": "Check the school site",
+  "src": "https://catalog.ben.edu/lisle-undergraduate/admissions/freshman",
+  "checked": "Dec 22, 2026"
+ },
+ "Concordia University Chicago": {
+  "gpa": "Case by case. Generally 2.0 GPA or higher",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.cuchicago.edu/admission-aid/apply-to-concordia/undergraduate/high-school-students",
+  "checked": "Dec 22, 2026"
+ },
+ "North Park University": {
+  "gpa": "Recommended 2.5 unweighted GPA. Test-optional",
+  "app": "Year-round (rolling)",
+  "aid": "Check the school site",
+  "src": "https://www.northpark.edu/admissions-aid/undergraduate-admissions/getting-started-with-north-park-university/admission-standards",
+  "checked": "Dec 22, 2026"
+ },
+ "Rockford University": {
+  "gpa": "Standard minimum 2.65 GPA (holistic review)",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.rockford.edu/admission/firstyear/",
+  "checked": "Dec 22, 2026"
+ },
+ "Principia College": {
+  "gpa": "Preferred minimum 2.8 GPA. Uses SAT/ACT scores",
+  "app": "Early Action Dec 1. Final Mar 15",
+  "aid": "Check the school site",
+  "src": "https://catalog.principiacollege.edu/admissions-finances/general-requirements-for-admissions",
+  "checked": "Dec 22, 2026"
  }
 }
