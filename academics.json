@@ -18,14 +18,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.astate.edu",
+  "npc": "https://www.astate.edu/admissions-and-aid/tuition-and-fees/estimate-your-costs.html#net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.astate.edu/",
   "coa": 27914,
   "coa_out": 34562,
-  "other": 7610,
-  "npc": "https://www.astate.edu/admissions-and-aid/tuition-and-fees/estimate-your-costs.html#net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7610
  },
  {
   "n": "Arkansas Tech University",
@@ -46,14 +46,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.atu.edu",
+  "npc": "https://www.atu.edu/finaid/npcalc.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.atu.edu/",
   "coa": 26879,
   "coa_out": 33054,
-  "other": 6956,
-  "npc": "https://www.atu.edu/finaid/npcalc.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6956
  },
  {
   "n": "Asbury University",
@@ -74,14 +74,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.asbury.edu",
+  "npc": "https://www.asbury.edu/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.asbury.edu/",
   "coa": 51388,
   "coa_out": null,
-  "other": 4652,
-  "npc": "https://www.asbury.edu/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4652
  },
  {
   "n": "Augustana College",
@@ -102,14 +102,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.augustana.edu",
+  "npc": "https://tcc.noellevitz.com/(S(2tzw1svr3ikxoegcvlbpwpef))/Augustana College/Freshman Students",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.augustana.edu/",
   "coa": 70682,
   "coa_out": null,
-  "other": 3890,
-  "npc": "https://tcc.noellevitz.com/(S(2tzw1svr3ikxoegcvlbpwpef))/Augustana College/Freshman Students",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3890
  },
  {
   "n": "Aurora University",
@@ -130,14 +130,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://aurora.edu",
+  "npc": "https://aurora.edu/admission/financialaid/calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://aurora.edu/",
   "coa": 48778,
   "coa_out": null,
-  "other": 4818,
-  "npc": "https://aurora.edu/admission/financialaid/calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4818
  },
  {
   "n": "Austin Peay State University",
@@ -158,14 +158,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.apsu.edu",
+  "npc": "https://app.meadowfi.com/apsu",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.apsu.edu/",
   "coa": 27952,
   "coa_out": 33712,
-  "other": 5090,
-  "npc": "https://app.meadowfi.com/apsu",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5090
  },
  {
   "n": "Bellarmine University",
@@ -186,14 +186,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.bellarmine.edu",
+  "npc": "https://www.shoppingsheet.com/shopping/landing/bellarmine",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.bellarmine.edu/",
   "coa": 66482,
   "coa_out": null,
-  "other": 4682,
-  "npc": "https://www.shoppingsheet.com/shopping/landing/bellarmine",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4682
  },
  {
   "n": "Belmont University",
@@ -214,14 +214,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.belmont.edu",
+  "npc": "https://www.belmont.edu/sfs/cost/net-price-calculator.html",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.belmont.edu/",
   "coa": 66700,
   "coa_out": null,
-  "other": 7420,
-  "npc": "https://www.belmont.edu/sfs/cost/net-price-calculator.html",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7420
  },
  {
   "n": "Benedictine University",
@@ -242,14 +242,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://ben.edu",
+  "npc": "https://ben.edu/net-price-calculator-lisle/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://ben.edu/",
   "coa": 54620,
   "coa_out": null,
-  "other": 5820,
-  "npc": "https://ben.edu/net-price-calculator-lisle/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 5820
  },
  {
   "n": "Berea College",
@@ -270,14 +270,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.berea.edu",
+  "npc": "https://berea.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.berea.edu/",
   "coa": 68522,
   "coa_out": null,
-  "other": 3900,
-  "npc": "https://berea.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3900
  },
  {
   "n": "Bradley University",
@@ -298,14 +298,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.bradley.edu",
+  "npc": "https://admissions.bradley.edu/ssl/estimator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.bradley.edu/",
   "coa": 61992,
   "coa_out": null,
-  "other": 4092,
-  "npc": "https://admissions.bradley.edu/ssl/estimator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4092
  },
  {
   "n": "Buena Vista University",
@@ -326,14 +326,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.bvu.edu",
+  "npc": "https://www.bvu.edu/admissions/financial-assistance/calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.bvu.edu/",
   "coa": 59030,
   "coa_out": null,
-  "other": 4578,
-  "npc": "https://www.bvu.edu/admissions/financial-assistance/calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4578
  },
  {
   "n": "Cameron University",
@@ -354,14 +354,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.cameron.edu",
+  "npc": "https://www.cameron.edu/financial_aid/cost-calculators",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.cameron.edu/",
   "coa": 25569,
   "coa_out": 34989,
-  "other": 7364,
-  "npc": "https://www.cameron.edu/financial_aid/cost-calculators",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 7364
  },
  {
   "n": "Central College",
@@ -382,14 +382,14 @@
   "app": "Rolling. Final deadline Aug 1",
   "aid": "Check the school site",
   "src": "https://bigfuture.collegeboard.org/colleges/central-college/admissions",
+  "url": "https://www.central.edu",
+  "npc": "https://www.central.edu/financial-aid/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.central.edu/",
   "coa": 38719,
   "coa_out": null,
-  "other": 4725,
-  "npc": "https://www.central.edu/financial-aid/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4725
  },
  {
   "n": "Centre College",
@@ -410,14 +410,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.centre.edu",
+  "npc": "https://centre.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.centre.edu/",
   "coa": 74110,
   "coa_out": null,
-  "other": 3770,
-  "npc": "https://centre.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3770
  },
  {
   "n": "Christian Brothers University",
@@ -438,14 +438,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.cbu.edu",
+  "npc": "https://www.cbu.edu/admissions-aid/financial-aid/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.cbu.edu/",
   "coa": 54994,
   "coa_out": null,
-  "other": 3694,
-  "npc": "https://www.cbu.edu/admissions-aid/financial-aid/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 3694
  },
  {
   "n": "Coe College",
@@ -466,14 +466,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.coe.edu",
+  "npc": "https://www.coe.edu/admission/financial-aid-scholarships/resources/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.coe.edu/",
   "coa": 73482,
   "coa_out": null,
-  "other": 4514,
-  "npc": "https://www.coe.edu/admission/financial-aid-scholarships/resources/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4514
  },
  {
   "n": "Concordia University Chicago",
@@ -494,14 +494,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.cuchicago.edu",
+  "npc": "https://www.cuchicago.edu/admission-aid/undergraduate-admission-aid/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.cuchicago.edu/",
   "coa": 53270,
   "coa_out": null,
-  "other": 2600,
-  "npc": "https://www.cuchicago.edu/admission-aid/undergraduate-admission-aid/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2600
  },
  {
   "n": "Cornell College",
@@ -522,14 +522,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.cornellcollege.edu",
+  "npc": "https://www.cornellcollege.edu/financial-assistance/net-price-calculator/index.shtml",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.cornellcollege.edu/",
   "coa": 71310,
   "coa_out": null,
-  "other": 4470,
-  "npc": "https://www.cornellcollege.edu/financial-assistance/net-price-calculator/index.shtml",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4470
  },
  {
   "n": "Creighton University",
@@ -550,14 +550,14 @@
   "app": "Opens Aug 1. Early Action Nov 1. Priority (scholarships) Dec 1. Rolling after",
   "aid": "FAFSA priority Jan 15",
   "src": "https://www.creighton.edu/admission-aid/undergraduate/how-to-apply/application-deadlines",
+  "url": "https://www.creighton.edu",
+  "npc": "https://www.creighton.edu/cost-aid/tuition-costs/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.creighton.edu/",
   "coa": 70113,
   "coa_out": null,
-  "other": 4700,
-  "npc": "https://www.creighton.edu/cost-aid/tuition-costs/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4700
  },
  {
   "n": "Dominican University",
@@ -578,14 +578,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.dom.edu",
+  "npc": "https://www.dom.edu/admission/office-financial-aid/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.dom.edu/",
   "coa": 55488,
   "coa_out": null,
-  "other": 2050,
-  "npc": "https://www.dom.edu/admission/office-financial-aid/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2050
  },
  {
   "n": "Drury University",
@@ -606,14 +606,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.drury.edu",
+  "npc": "https://www.collegeraptor.com/shopping/school/drury-university-mo--177214",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.drury.edu/",
   "coa": 55940,
   "coa_out": null,
-  "other": 5240,
-  "npc": "https://www.collegeraptor.com/shopping/school/drury-university-mo--177214",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5240
  },
  {
   "n": "East Central University",
@@ -634,14 +634,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.ecok.edu",
+  "npc": "https://www.ecok.edu/current-students/paying-college/net-price-calculator.php",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.ecok.edu/",
   "coa": 24894,
   "coa_out": 35004,
-  "other": 6958,
-  "npc": "https://www.ecok.edu/current-students/paying-college/net-price-calculator.php",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6958
  },
  {
   "n": "East Tennessee State University",
@@ -662,14 +662,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.etsu.edu",
+  "npc": "https://www.etsu.edu/financial-aid-and-scholarships/cost/netprice.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.etsu.edu/",
   "coa": 31930,
   "coa_out": 36130,
-  "other": 9450,
-  "npc": "https://www.etsu.edu/financial-aid-and-scholarships/cost/netprice.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 9450
  },
  {
   "n": "Eastern Illinois University",
@@ -690,14 +690,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.eiu.edu",
+  "npc": "https://www.eiu.edu/finaid/calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.eiu.edu/",
   "coa": 29908,
   "coa_out": 32515,
-  "other": 2234,
-  "npc": "https://www.eiu.edu/finaid/calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 2234
  },
  {
   "n": "Eastern Kentucky University",
@@ -718,14 +718,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.eku.edu",
+  "npc": "https://application.eku.edu/register/sai_npc",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.eku.edu/",
   "coa": 27218,
   "coa_out": 28778,
-  "other": 3816,
-  "npc": "https://application.eku.edu/register/sai_npc",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3816
  },
  {
   "n": "Elmhurst University",
@@ -746,14 +746,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.elmhurst.edu",
+  "npc": "https://www.elmhurst.edu/admission/financial-aid/tuition-fees/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.elmhurst.edu/",
   "coa": 68938,
   "coa_out": null,
-  "other": 7504,
-  "npc": "https://www.elmhurst.edu/admission/financial-aid/tuition-fees/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 7504
  },
  {
   "n": "Emporia State University",
@@ -774,14 +774,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.emporia.edu",
+  "npc": "https://www.emporia.edu/financial-aid/financial-information-consumers/net-price-calculator-tool/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.emporia.edu/",
   "coa": 23321,
   "coa_out": 31634,
-  "other": 4955,
-  "npc": "https://www.emporia.edu/financial-aid/financial-information-consumers/net-price-calculator-tool/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4955
  },
  {
   "n": "Fort Hays State University",
@@ -802,14 +802,14 @@
   "app": "Rolling. Scholarship application: priority Nov 15, final Feb 15",
   "aid": "FAFSA priority Dec 1",
   "src": "https://fhsu.edu/finaid/scholarships",
+  "url": "https://www.fhsu.edu",
+  "npc": "https://www.fhsu.edu/admissions/tuition/calculateexpenses",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.fhsu.edu/",
   "coa": 21695,
   "coa_out": 34017,
-  "other": 6146,
-  "npc": "https://www.fhsu.edu/admissions/tuition/calculateexpenses",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6146
  },
  {
   "n": "Grinnell College",
@@ -830,14 +830,14 @@
   "app": "Early Decision I Nov 15. Early Decision II Jan 5. Regular Jan 15",
   "aid": "CSS Profile + FAFSA by your application deadline",
   "src": "https://grinnell.edu/node/5392",
+  "url": "https://www.grinnell.edu",
+  "npc": "https://npc.collegeboard.org/student/app/grinnell",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.grinnell.edu/",
   "coa": 91594,
   "coa_out": null,
-  "other": 1900,
-  "npc": "https://npc.collegeboard.org/student/app/grinnell",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 1900
  },
  {
   "n": "Harding University",
@@ -858,14 +858,14 @@
   "app": "Rolling. Priority commitment period Oct 1 to Mar 15",
   "aid": "Check the school site",
   "src": "https://www.harding.edu/admissions/apply-undergrad",
+  "url": "https://www.harding.edu",
+  "npc": "https://www.harding.edu/about/offices-departments/finaid/index.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.harding.edu/",
   "coa": 44336,
   "coa_out": null,
-  "other": 6930,
-  "npc": "https://www.harding.edu/about/offices-departments/finaid/index.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6930
  },
  {
   "n": "Henderson State University",
@@ -886,14 +886,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.hsu.edu",
+  "npc": "https://www.hsu.edu/pages/future-students/financial-aid/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.hsu.edu/",
   "coa": 26106,
   "coa_out": 28554,
-  "other": 7670,
-  "npc": "https://www.hsu.edu/pages/future-students/financial-aid/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 7670
  },
  {
   "n": "Hendrix College",
@@ -914,14 +914,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.hendrix.edu",
+  "npc": "https://app.meadowfi.com/hendrix",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.hendrix.edu/",
   "coa": 59266,
   "coa_out": null,
-  "other": 4420,
-  "npc": "https://app.meadowfi.com/hendrix",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4420
  },
  {
   "n": "Illinois College",
@@ -942,14 +942,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.ic.edu",
+  "npc": "https://www.ic.edu/npc",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.ic.edu/",
   "coa": 53520,
   "coa_out": null,
-  "other": 1500,
-  "npc": "https://www.ic.edu/npc",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 1500
  },
  {
   "n": "Illinois State University",
@@ -970,14 +970,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://illinoisstate.edu",
+  "npc": "https://financialaid.illinoisstate.edu/paying",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://illinoisstate.edu/",
   "coa": 35238,
   "coa_out": 47304,
-  "other": 6704,
-  "npc": "https://financialaid.illinoisstate.edu/paying",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6704
  },
  {
   "n": "Illinois Wesleyan University",
@@ -998,14 +998,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.iwu.edu",
+  "npc": "https://www.iwu.edu/financial-aid/calculators.html",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.iwu.edu/",
   "coa": 75548,
   "coa_out": null,
-  "other": 2500,
-  "npc": "https://www.iwu.edu/financial-aid/calculators.html",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2500
  },
  {
   "n": "Kansas State University",
@@ -1026,14 +1026,14 @@
   "app": "Rolling. Priority date Dec 1 for admission and scholarships",
   "aid": "FAFSA priority Dec 1",
   "src": "https://www.k-state.edu/admissions/apply/deadlines.html",
+  "url": "https://www.k-state.edu",
+  "npc": "https://www.k-state.edu/sfa/cost/net-price-calculator/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.k-state.edu/",
   "coa": 29437,
   "coa_out": 47391,
-  "other": 4206,
-  "npc": "https://www.k-state.edu/sfa/cost/net-price-calculator/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4206
  },
  {
   "n": "Kentucky State University",
@@ -1054,14 +1054,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.kysu.edu",
+  "npc": "https://kysu.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.kysu.edu/",
   "coa": 27248,
   "coa_out": 31588,
-  "other": 8255,
-  "npc": "https://kysu.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 8255
  },
  {
   "n": "Kentucky Wesleyan College",
@@ -1082,14 +1082,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://kwc.edu",
+  "npc": "https://kwc.edu/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://kwc.edu/",
   "coa": 52615,
   "coa_out": null,
-  "other": 4375,
-  "npc": "https://kwc.edu/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4375
  },
  {
   "n": "Knox College",
@@ -1110,14 +1110,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.knox.edu",
+  "npc": "https://www.knox.edu/admission/cost-and-financial-aid/scholarship-and-cost-estimator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.knox.edu/",
   "coa": 74076,
   "coa_out": null,
-  "other": 2700,
-  "npc": "https://www.knox.edu/admission/cost-and-financial-aid/scholarship-and-cost-estimator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2700
  },
  {
   "n": "Lane College",
@@ -1138,14 +1138,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lanecollege.edu",
+  "npc": "https://www.lanecollege.edu/financial-aid-tuition/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lanecollege.edu/",
   "coa": 26418,
   "coa_out": null,
-  "other": 4970,
-  "npc": "https://www.lanecollege.edu/financial-aid-tuition/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4970
  },
  {
   "n": "Lee University",
@@ -1166,14 +1166,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.leeuniversity.edu",
+  "npc": "https://www.leeuniversity.edu/financial-aid/cost/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.leeuniversity.edu/",
   "coa": 41000,
   "coa_out": null,
-  "other": 5680,
-  "npc": "https://www.leeuniversity.edu/financial-aid/cost/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5680
  },
  {
   "n": "Lewis University",
@@ -1194,14 +1194,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lewisu.edu",
+  "npc": "https://www.lewisu.edu/admissions/finaid/scholarshipcalculator.htm",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lewisu.edu/",
   "coa": 57116,
   "coa_out": null,
-  "other": 3786,
-  "npc": "https://www.lewisu.edu/admissions/finaid/scholarshipcalculator.htm",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 3786
  },
  {
   "n": "Lincoln Memorial University",
@@ -1222,14 +1222,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lmunet.edu",
+  "npc": "https://lmunet.clearcostcalculator.com/student/default/netpricecalculator/survey",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lmunet.edu/",
   "coa": 45641,
   "coa_out": null,
-  "other": 5707,
-  "npc": "https://lmunet.clearcostcalculator.com/student/default/netpricecalculator/survey",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5707
  },
  {
   "n": "Lincoln University (Missouri)",
@@ -1250,14 +1250,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lincolnu.edu",
+  "npc": "https://www.lincolnu.edu/admissions/financial-aid/net-price-calculator.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lincolnu.edu/",
   "coa": 27100,
   "coa_out": 35390,
-  "other": 5468,
-  "npc": "https://www.lincolnu.edu/admissions/financial-aid/net-price-calculator.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5468
  },
  {
   "n": "Lindenwood University",
@@ -1278,14 +1278,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lindenwood.edu",
+  "npc": "https://www.lindenwood.edu/admissions/student-financial-services/net-price-calculator/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lindenwood.edu/",
   "coa": 43012,
   "coa_out": null,
-  "other": 7816,
-  "npc": "https://www.lindenwood.edu/admissions/student-financial-services/net-price-calculator/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7816
  },
  {
   "n": "Lipscomb University",
@@ -1306,14 +1306,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lipscomb.edu",
+  "npc": "https://www.lipscomb.edu/admission/tuition-and-financial-aid",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.lipscomb.edu/",
   "coa": 64828,
   "coa_out": null,
-  "other": 6460,
-  "npc": "https://www.lipscomb.edu/admission/tuition-and-financial-aid",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6460
  },
  {
   "n": "Loras College",
@@ -1334,14 +1334,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.loras.edu",
+  "npc": "https://www.loras.edu/financial-aid/netpricecalculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.loras.edu/",
   "coa": 56874,
   "coa_out": null,
-  "other": 3680,
-  "npc": "https://www.loras.edu/financial-aid/netpricecalculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3680
  },
  {
   "n": "Luther College",
@@ -1362,14 +1362,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.luther.edu",
+  "npc": "https://luther.edu/admission-aid/cost-financial-aid/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.luther.edu/",
   "coa": 70405,
   "coa_out": null,
-  "other": 4055,
-  "npc": "https://luther.edu/admission-aid/cost-financial-aid/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4055
  },
  {
   "n": "Lyon College",
@@ -1390,14 +1390,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.lyon.edu",
+  "npc": "https://app.virtueanalytics.com/npc/lyon/home/step/0",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.lyon.edu/",
   "coa": 45750,
   "coa_out": null,
-  "other": 4000,
-  "npc": "https://app.virtueanalytics.com/npc/lyon/home/step/0",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4000
  },
  {
   "n": "Maryville College",
@@ -1418,14 +1418,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.maryvillecollege.edu",
+  "npc": "https://www.maryvillecollege.edu/admissions/finaid/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.maryvillecollege.edu/",
   "coa": 58436,
   "coa_out": null,
-  "other": 4054,
-  "npc": "https://www.maryvillecollege.edu/admissions/finaid/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4054
  },
  {
   "n": "Maryville University",
@@ -1446,14 +1446,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.maryville.edu",
+  "npc": "https://maryville.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.maryville.edu/",
   "coa": 45930,
   "coa_out": null,
-  "other": 4264,
-  "npc": "https://maryville.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4264
  },
  {
   "n": "McKendree University",
@@ -1474,14 +1474,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.mckendree.edu",
+  "npc": "https://mckendree.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.mckendree.edu/",
   "coa": 52062,
   "coa_out": null,
-  "other": 3710,
-  "npc": "https://mckendree.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 3710
  },
  {
   "n": "Middle Tennessee State University",
@@ -1502,14 +1502,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.mtsu.edu",
+  "npc": "https://www.mtsu.edu/financialaid/npcalc/npcalc.htm",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.mtsu.edu/",
   "coa": 30340,
   "coa_out": 52836,
-  "other": 6516,
-  "npc": "https://www.mtsu.edu/financialaid/npcalc/npcalc.htm",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6516
  },
  {
   "n": "Millikin University",
@@ -1530,14 +1530,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://millikin.edu",
+  "npc": "https://tcc.ruffalonl.com/Millikin University/First-Year-Students",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://millikin.edu/",
   "coa": 44121,
   "coa_out": null,
-  "other": 3378,
-  "npc": "https://tcc.ruffalonl.com/Millikin University/First-Year-Students",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3378
  },
  {
   "n": "Missouri Southern State University",
@@ -1558,14 +1558,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.mssu.edu",
+  "npc": "https://www.mssu.edu/student-affairs/financial-aid/netcalc.php",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.mssu.edu/",
   "coa": 23666,
   "coa_out": 32066,
-  "other": 5055,
-  "npc": "https://www.mssu.edu/student-affairs/financial-aid/netcalc.php",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5055
  },
  {
   "n": "Missouri State University",
@@ -1586,14 +1586,14 @@
   "app": "Rolling. Scholarship priority Dec 1",
   "aid": "FAFSA priority Feb 1",
   "src": "https://www.missouristate.edu/Admissions/AdmissionsViewbook/apply.htm",
+  "url": "https://www.missouristate.edu",
+  "npc": "https://missouristate.studentaidcalculator.com/welcome.aspx",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.missouristate.edu/",
   "coa": 26710,
   "coa_out": 36342,
-  "other": 5304,
-  "npc": "https://missouristate.studentaidcalculator.com/welcome.aspx",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5304
  },
  {
   "n": "Missouri University of Science and Technology",
@@ -1614,14 +1614,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.mst.edu",
+  "npc": "https://sfs.mst.edu/tuitioncosts/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.mst.edu/",
   "coa": 32302,
   "coa_out": 51490,
-  "other": 3134,
-  "npc": "https://sfs.mst.edu/tuitioncosts/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 3134
  },
  {
   "n": "Missouri Western State University",
@@ -1642,14 +1642,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.missouriwestern.edu",
+  "npc": "https://forms.missouriwestern.edu/finaid/npcalc010.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.missouriwestern.edu/",
   "coa": 32588,
   "coa_out": 42458,
-  "other": 6190,
-  "npc": "https://forms.missouriwestern.edu/finaid/npcalc010.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6190
  },
  {
   "n": "Monmouth College",
@@ -1670,14 +1670,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.monmouthcollege.edu",
+  "npc": "https://www.monmouthcollege.edu/offices/student-financial-planning/cost-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.monmouthcollege.edu/",
   "coa": 61430,
   "coa_out": null,
-  "other": 3250,
-  "npc": "https://www.monmouthcollege.edu/offices/student-financial-planning/cost-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3250
  },
  {
   "n": "Morehead State University",
@@ -1698,14 +1698,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.moreheadstate.edu",
+  "npc": "https://tcc.ruffalonl.com/morehead state university/npc",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.moreheadstate.edu/",
   "coa": 25472,
   "coa_out": 30642,
-  "other": 3558,
-  "npc": "https://tcc.ruffalonl.com/morehead state university/npc",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3558
  },
  {
   "n": "Murray State University",
@@ -1726,14 +1726,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.murraystate.edu",
+  "npc": "https://www.murraystate.edu/admissions/BursarsOffice/net-price.aspx",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.murraystate.edu/",
   "coa": 26460,
   "coa_out": 36816,
-  "other": 4650,
-  "npc": "https://www.murraystate.edu/admissions/BursarsOffice/net-price.aspx",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4650
  },
  {
   "n": "Nebraska Wesleyan University",
@@ -1754,14 +1754,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.nebrwesleyan.edu",
+  "npc": "https://www.nebrwesleyan.edu/net_price_calculator/index.html",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.nebrwesleyan.edu/",
   "coa": 62640,
   "coa_out": null,
-  "other": 4500,
-  "npc": "https://www.nebrwesleyan.edu/net_price_calculator/index.html",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4500
  },
  {
   "n": "Newman University",
@@ -1782,14 +1782,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.newmanu.edu",
+  "npc": "https://newmanu.edu/admissions/financial-aid/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.newmanu.edu/",
   "coa": 53053,
   "coa_out": null,
-  "other": 4753,
-  "npc": "https://newmanu.edu/admissions/financial-aid/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4753
  },
  {
   "n": "North Central College",
@@ -1810,14 +1810,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://northcentralcollege.edu",
+  "npc": "https://northcentralcollege.edu/financial-aid/estimate",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://northcentralcollege.edu/",
   "coa": 67182,
   "coa_out": null,
-  "other": 4526,
-  "npc": "https://northcentralcollege.edu/financial-aid/estimate",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4526
  },
  {
   "n": "North Park University",
@@ -1838,14 +1838,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.northpark.edu",
+  "npc": "https://www.northpark.edu/Financial-Aid/Undergraduate/Cost/Net-Price-Calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.northpark.edu/",
   "coa": 54260,
   "coa_out": null,
-  "other": 3500,
-  "npc": "https://www.northpark.edu/Financial-Aid/Undergraduate/Cost/Net-Price-Calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3500
  },
  {
   "n": "Northeastern State University",
@@ -1866,14 +1866,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.nsuok.edu",
+  "npc": "https://offices.nsuok.edu/_resources/includes/costcalculator.inc",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.nsuok.edu/",
   "coa": 24715,
   "coa_out": 34382,
-  "other": 4226,
-  "npc": "https://offices.nsuok.edu/_resources/includes/costcalculator.inc",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4226
  },
  {
   "n": "Northern Illinois University",
@@ -1894,14 +1894,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.niu.edu",
+  "npc": "https://www.niu.edu/bursar/tuition/estimator.shtml",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.niu.edu/",
   "coa": 32484,
   "coa_out": null,
-  "other": 4012,
-  "npc": "https://www.niu.edu/bursar/tuition/estimator.shtml",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4012
  },
  {
   "n": "Northern Kentucky University",
@@ -1922,14 +1922,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.nku.edu",
+  "npc": "https://nku.studentaidcalculator.com/welcome.aspx",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.nku.edu/",
   "coa": 27920,
   "coa_out": 39176,
-  "other": 3500,
-  "npc": "https://nku.studentaidcalculator.com/welcome.aspx",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3500
  },
  {
   "n": "Northwest Missouri State University",
@@ -1950,14 +1950,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.nwmissouri.edu",
+  "npc": "https://www.nwmissouri.edu/finaid/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.nwmissouri.edu/",
   "coa": 26787,
   "coa_out": 33768,
-  "other": 2976,
-  "npc": "https://www.nwmissouri.edu/finaid/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 2976
  },
  {
   "n": "Northwestern Oklahoma State University",
@@ -1978,14 +1978,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.nwosu.edu",
+  "npc": "https://www.nwosu.edu/uploads//npc.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.nwosu.edu/",
   "coa": 22056,
   "coa_out": 27750,
-  "other": 8050,
-  "npc": "https://www.nwosu.edu/uploads//npc.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 8050
  },
  {
   "n": "Northwestern University",
@@ -2006,14 +2006,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.northwestern.edu",
+  "npc": "https://npc.collegeboard.org/student/app/northwestern",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.northwestern.edu/",
   "coa": 97943,
   "coa_out": null,
-  "other": 5379,
-  "npc": "https://npc.collegeboard.org/student/app/northwestern",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5379
  },
  {
   "n": "Oklahoma Baptist University",
@@ -2034,14 +2034,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.okbu.edu",
+  "npc": "https://www.okbu.edu/financial-aid/net-price-calculator.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.okbu.edu/",
   "coa": 51700,
   "coa_out": null,
-  "other": 4430,
-  "npc": "https://www.okbu.edu/financial-aid/net-price-calculator.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4430
  },
  {
   "n": "Oklahoma Christian University",
@@ -2062,14 +2062,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.oc.edu",
+  "npc": "https://www.oc.edu/admissions/financial-services/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.oc.edu/",
   "coa": 43500,
   "coa_out": null,
-  "other": 6000,
-  "npc": "https://www.oc.edu/admissions/financial-services/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6000
  },
  {
   "n": "Oklahoma State University",
@@ -2090,14 +2090,14 @@
   "app": "Rolling. Scholarships: Nov 1 early, Feb 1 priority",
   "aid": "File the FAFSA early. State grants go first come, first served",
   "src": "https://go.okstate.edu/admissions/freshman/dates-deadlines.html",
+  "url": "https://www.okstate.edu",
+  "npc": "https://orange.okstate.edu/register/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.okstate.edu/",
   "coa": 29344,
   "coa_out": 44864,
-  "other": 7120,
-  "npc": "https://orange.okstate.edu/register/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7120
  },
  {
   "n": "Oral Roberts University",
@@ -2118,14 +2118,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://oru.edu",
+  "npc": "https://oru.edu/admissions/price-calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://oru.edu/",
   "coa": 55010,
   "coa_out": null,
-  "other": 6420,
-  "npc": "https://oru.edu/admissions/price-calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6420
  },
  {
   "n": "Ouachita Baptist University",
@@ -2146,14 +2146,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://obu.edu",
+  "npc": "https://obu.edu/netpricecalculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://obu.edu/",
   "coa": 52222,
   "coa_out": null,
-  "other": 6282,
-  "npc": "https://obu.edu/netpricecalculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6282
  },
  {
   "n": "Park University",
@@ -2174,14 +2174,14 @@
   "app": "Rolling. Scholarship priority Nov 1",
   "aid": "Check the school site",
   "src": "https://www.commonapp.org/explore/park-university",
+  "url": "https://www.park.edu",
+  "npc": "https://npc.collegeboard.org/app/park",
+  "elig": "NAIA: 2.3 GPA, or 2.0 plus a qualifying test score or top-half class rank",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.park.edu/",
   "coa": 33114,
   "coa_out": null,
-  "other": 5120,
-  "npc": "https://npc.collegeboard.org/app/park",
-  "elig": "NAIA: 2.3 GPA, or 2.0 plus a qualifying test score or top-half class rank"
+  "other": 5120
  },
  {
   "n": "Pittsburg State University",
@@ -2202,14 +2202,14 @@
   "app": "Rolling. Scholarship priority Feb 1",
   "aid": "Check the school site",
   "src": "https://pittstate.edu/admission/undergraduate/first-year-students.html",
+  "url": "https://www.pittstate.edu",
+  "npc": "https://www.pittstate.edu/financial-aid/npc/index.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.pittstate.edu/",
   "coa": 25893,
   "coa_out": 37237,
-  "other": 6792,
-  "npc": "https://www.pittstate.edu/financial-aid/npc/index.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6792
  },
  {
   "n": "Principia College",
@@ -2230,14 +2230,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.principiacollege.edu",
+  "npc": "https://npc.collegeboard.org/app/principia",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.principiacollege.edu/",
   "coa": 52290,
   "coa_out": null,
-  "other": 2000,
-  "npc": "https://npc.collegeboard.org/app/principia",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2000
  },
  {
   "n": "Quincy University",
@@ -2258,14 +2258,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.quincy.edu",
+  "npc": "https://www.quincy.edu/admissions/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.quincy.edu/",
   "coa": 55300,
   "coa_out": null,
-  "other": 2900,
-  "npc": "https://www.quincy.edu/admissions/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 2900
  },
  {
   "n": "Rhodes College",
@@ -2286,14 +2286,14 @@
   "app": "Early Decision I Nov 1. Early Action Nov 15. Early Decision II Jan 15. Regular: January (check the site)",
   "aid": "FAFSA: Nov 1 (ED I), Nov 15 (EA), Jan 31 (Regular). Merit scholarship priority Dec 1",
   "src": "https://www.rhodes.edu/new-financial-aid/first-year",
+  "url": "https://www.rhodes.edu",
+  "npc": "https://www.rhodes.edu/admission-aid/cost-affordability/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.rhodes.edu/",
   "coa": 77418,
   "coa_out": null,
-  "other": 4000,
-  "npc": "https://www.rhodes.edu/admission-aid/cost-affordability/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4000
  },
  {
   "n": "Rockford University",
@@ -2314,14 +2314,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.rockford.edu",
+  "npc": "https://tcc.ruffalonl.com/Rockford University/Freshman-Students",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.rockford.edu/",
   "coa": 58205,
   "coa_out": null,
-  "other": 6575,
-  "npc": "https://tcc.ruffalonl.com/Rockford University/Freshman-Students",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 6575
  },
  {
   "n": "Rockhurst University",
@@ -2342,14 +2342,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.rockhurst.edu",
+  "npc": "https://www.rockhurst.edu/admissions/freshman/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.rockhurst.edu/",
   "coa": 66284,
   "coa_out": null,
-  "other": 7774,
-  "npc": "https://www.rockhurst.edu/admissions/freshman/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 7774
  },
  {
   "n": "Rogers State University",
@@ -2370,14 +2370,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.rsu.edu",
+  "npc": "https://tcc.ruffalonl.com/rogers state university/net_price_calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.rsu.edu/",
   "coa": 25924,
   "coa_out": 34584,
-  "other": 8292,
-  "npc": "https://tcc.ruffalonl.com/rogers state university/net_price_calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 8292
  },
  {
   "n": "Saint Louis University",
@@ -2398,14 +2398,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.slu.edu",
+  "npc": "https://www.slu.edu/financial-aid/tuition-and-costs/calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.slu.edu/",
   "coa": 80936,
   "coa_out": null,
-  "other": 7156,
-  "npc": "https://www.slu.edu/financial-aid/tuition-and-costs/calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7156
  },
  {
   "n": "Sewanee: The University of the South",
@@ -2426,14 +2426,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.sewanee.edu",
+  "npc": "https://collegepricecalculator.com/sewanee",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.sewanee.edu/",
   "coa": 77104,
   "coa_out": null,
-  "other": 2250,
-  "npc": "https://collegepricecalculator.com/sewanee",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 2250
  },
  {
   "n": "Southeast Missouri State University",
@@ -2454,14 +2454,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.semo.edu",
+  "npc": "https://tcc.ruffalonl.com/southeast missouri state university/freshman-students",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.semo.edu/",
   "coa": 29122,
   "coa_out": null,
-  "other": 6654,
-  "npc": "https://tcc.ruffalonl.com/southeast missouri state university/freshman-students",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6654
  },
  {
   "n": "Southeastern Oklahoma State University",
@@ -2482,14 +2482,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.se.edu",
+  "npc": "https://www.se.edu/admission/net-price-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.se.edu/",
   "coa": 20056,
   "coa_out": 29596,
-  "other": 4816,
-  "npc": "https://www.se.edu/admission/net-price-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4816
  },
  {
   "n": "Southern Arkansas University",
@@ -2510,14 +2510,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.saumag.edu",
+  "npc": "https://web.saumag.edu/admissions/cost-calculator/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.saumag.edu/",
   "coa": 26815,
   "coa_out": 32695,
-  "other": 8471,
-  "npc": "https://web.saumag.edu/admissions/cost-calculator/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 8471
  },
  {
   "n": "Southern Illinois University",
@@ -2538,14 +2538,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://siu.edu",
+  "npc": "https://siu.studentaidcalculator.com/survey.aspx",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://siu.edu/",
   "coa": 29726,
   "coa_out": null,
-  "other": 3841,
-  "npc": "https://siu.studentaidcalculator.com/survey.aspx",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3841
  },
  {
   "n": "Southern Illinois University Edwardsville",
@@ -2566,14 +2566,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.siue.edu",
+  "npc": "https://siue.studentaidcalculator.com/welcome.aspx",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.siue.edu/",
   "coa": 31475,
   "coa_out": null,
-  "other": 6945,
-  "npc": "https://siue.studentaidcalculator.com/welcome.aspx",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6945
  },
  {
   "n": "Southern Nazarene University",
@@ -2594,14 +2594,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.snu.edu",
+  "npc": "https://www.snu.edu/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.snu.edu/",
   "coa": 48422,
   "coa_out": null,
-  "other": 5685,
-  "npc": "https://www.snu.edu/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5685
  },
  {
   "n": "Southwest Baptist University",
@@ -2622,14 +2622,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.sbuniv.edu",
+  "npc": "https://www.sbuniv.edu/admissions/financial-aid/estimator.php",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.sbuniv.edu/",
   "coa": 45134,
   "coa_out": null,
-  "other": 3634,
-  "npc": "https://www.sbuniv.edu/admissions/financial-aid/estimator.php",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 3634
  },
  {
   "n": "Southwestern Oklahoma State University",
@@ -2650,14 +2650,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.swosu.edu",
+  "npc": "https://tcc.ruffalonl.com/Southwestern Oklahoma State University/Freshman-Students",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.swosu.edu/",
   "coa": 26839,
   "coa_out": 26869,
-  "other": 10308,
-  "npc": "https://tcc.ruffalonl.com/Southwestern Oklahoma State University/Freshman-Students",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 10308
  },
  {
   "n": "Spalding University",
@@ -2678,14 +2678,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.spalding.edu",
+  "npc": "https://npc.spalding.edu/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.spalding.edu/",
   "coa": 51132,
   "coa_out": null,
-  "other": 8718,
-  "npc": "https://npc.spalding.edu/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 8718
  },
  {
   "n": "Tennessee Tech University",
@@ -2706,14 +2706,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.tntech.edu",
+  "npc": "https://www.tntech.edu/financialaid/cost/calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.tntech.edu/",
   "coa": 32591,
   "coa_out": 36791,
-  "other": 6830,
-  "npc": "https://www.tntech.edu/financialaid/cost/calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6830
  },
  {
   "n": "Thomas More University",
@@ -2734,14 +2734,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.thomasmore.edu",
+  "npc": "https://www2.thomasmore.edu/financial_aid/netprice_introduction.cfm",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.thomasmore.edu/",
   "coa": 57348,
   "coa_out": null,
-  "other": 5448,
-  "npc": "https://www2.thomasmore.edu/financial_aid/netprice_introduction.cfm",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5448
  },
  {
   "n": "Transylvania University",
@@ -2762,14 +2762,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.transy.edu",
+  "npc": "https://tcc.ruffalonl.com/Transylvania University/Freshmen Students",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.transy.edu/",
   "coa": 67794,
   "coa_out": null,
-  "other": 3665,
-  "npc": "https://tcc.ruffalonl.com/Transylvania University/Freshmen Students",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3665
  },
  {
   "n": "Trevecca Nazarene University",
@@ -2790,14 +2790,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.trevecca.edu",
+  "npc": "https://www.trevecca.edu/admissions/financial-aid/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.trevecca.edu/",
   "coa": 47230,
   "coa_out": null,
-  "other": 2830,
-  "npc": "https://www.trevecca.edu/admissions/financial-aid/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 2830
  },
  {
   "n": "Truman State University",
@@ -2818,14 +2818,14 @@
   "app": "Rolling. Apply by Dec 1 for competitive scholarships",
   "aid": "Check the school site",
   "src": "https://www.truman.edu/admission-cost/cost-aid/scholarships/competitive-scholarships/",
+  "url": "https://www.truman.edu",
+  "npc": "https://www.truman.edu/admission-cost/net-price-calculator/step-1/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.truman.edu/",
   "coa": 28617,
   "coa_out": 37686,
-  "other": 6140,
-  "npc": "https://www.truman.edu/admission-cost/net-price-calculator/step-1/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 6140
  },
  {
   "n": "Union University",
@@ -2846,14 +2846,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uu.edu",
+  "npc": "https://www.uu.edu/financialaid/undergraduate/npc/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uu.edu/",
   "coa": 67350,
   "coa_out": null,
-  "other": 9280,
-  "npc": "https://www.uu.edu/financialaid/undergraduate/npc/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 9280
  },
  {
   "n": "University of Arkansas",
@@ -2874,14 +2874,14 @@
   "app": "Opens in July. Priority Nov 1. Scholarship application Nov 15. Final Aug 1",
   "aid": "FAFSA priority Dec 1",
   "src": "https://admissions.uark.edu/apply/high-school-counselors.php",
+  "url": "https://www.uark.edu",
+  "npc": "https://finaid.uark.edu/aid-calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.uark.edu/",
   "coa": 32690,
   "coa_out": 53744,
-  "other": 7226,
-  "npc": "https://finaid.uark.edu/aid-calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7226
  },
  {
   "n": "University of Arkansas at Monticello",
@@ -2902,14 +2902,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uamont.edu",
+  "npc": "https://www.uamont.edu/netprice/npcalc.htm",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uamont.edu/",
   "coa": 25947,
   "coa_out": 31797,
-  "other": 7730,
-  "npc": "https://www.uamont.edu/netprice/npcalc.htm",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 7730
  },
  {
   "n": "University of Arkansas at Pine Bluff",
@@ -2930,14 +2930,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uapb.edu",
+  "npc": "https://www.uapb.edu/admissions/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uapb.edu/",
   "coa": 24442,
   "coa_out": 33504,
-  "other": 5339,
-  "npc": "https://www.uapb.edu/admissions/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5339
  },
  {
   "n": "University of Arkansas-Fort Smith",
@@ -2958,14 +2958,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://uafs.edu",
+  "npc": "https://uafs.edu/tuition-and-aid/net-price-calculator.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://uafs.edu/",
   "coa": 26384,
   "coa_out": 30704,
-  "other": 7953,
-  "npc": "https://uafs.edu/tuition-and-aid/net-price-calculator.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 7953
  },
  {
   "n": "University of Central Arkansas",
@@ -2986,14 +2986,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uca.edu",
+  "npc": "https://uca.edu/financialaid/net-price-calculator/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uca.edu/",
   "coa": 28570,
   "coa_out": 36376,
-  "other": 8064,
-  "npc": "https://uca.edu/financialaid/net-price-calculator/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 8064
  },
  {
   "n": "University of Central Missouri",
@@ -3014,14 +3014,14 @@
   "app": "Rolling. Scholarship Finder priority Feb 1",
   "aid": "FAFSA by Missouri's state priority date (early Feb) for UCM grants",
   "src": "https://ucmo.edu/future-students/admissions/requirements",
+  "url": "https://www.ucmo.edu",
+  "npc": "https://www.ucmo.edu/future-students/tuition-and-costs/cost-calculators/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.ucmo.edu/",
   "coa": 25407,
   "coa_out": 34317,
-  "other": 4010,
-  "npc": "https://www.ucmo.edu/future-students/tuition-and-costs/cost-calculators/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4010
  },
  {
   "n": "University of Central Oklahoma",
@@ -3042,14 +3042,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uco.edu",
+  "npc": "https://www.uco.edu/admissions-aid/financial-aid/",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uco.edu/",
   "coa": 29643,
   "coa_out": 40530,
-  "other": 10500,
-  "npc": "https://www.uco.edu/admissions-aid/financial-aid/",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 10500
  },
  {
   "n": "University of Chicago",
@@ -3070,14 +3070,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uchicago.edu",
+  "npc": "https://financialaid.uchicago.edu/undergraduate/resources-and-tools/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.uchicago.edu/",
   "coa": 98997,
   "coa_out": null,
-  "other": 4200,
-  "npc": "https://financialaid.uchicago.edu/undergraduate/resources-and-tools/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4200
  },
  {
   "n": "University of Dubuque",
@@ -3098,14 +3098,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.dbq.edu",
+  "npc": "https://www.dbq.edu/admissionaid/financialaid/netpricecalculator/netpricecalculator.html",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.dbq.edu/",
   "coa": 60870,
   "coa_out": null,
-  "other": 4020,
-  "npc": "https://www.dbq.edu/admissionaid/financialaid/netpricecalculator/netpricecalculator.html",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 4020
  },
  {
   "n": "University of Illinois",
@@ -3126,14 +3126,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.illinois.edu",
+  "npc": "https://secure.osfa.illinois.edu/npc/npc.asp",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.illinois.edu/",
   "coa": 35238,
   "coa_out": 55590,
-  "other": 3700,
-  "npc": "https://secure.osfa.illinois.edu/npc/npc.asp",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3700
  },
  {
   "n": "University of Illinois Chicago",
@@ -3154,14 +3154,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uic.edu",
+  "npc": "https://financialaid.uic.edu/cost/cost-attendance-coa/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uic.edu/",
   "coa": 39178,
   "coa_out": 55280,
-  "other": 7426,
-  "npc": "https://financialaid.uic.edu/cost/cost-attendance-coa/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7426
  },
  {
   "n": "University of Illinois Springfield",
@@ -3182,14 +3182,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uis.edu",
+  "npc": "https://www.uis.edu/sites/default/files/calculator/npcalc.htm",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uis.edu/",
   "coa": 29564,
   "coa_out": 39719,
-  "other": 4200,
-  "npc": "https://www.uis.edu/sites/default/files/calculator/npcalc.htm",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4200
  },
  {
   "n": "University of Iowa",
@@ -3210,14 +3210,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://uiowa.edu",
+  "npc": "https://admissions.uiowa.edu/finances/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://uiowa.edu/",
   "coa": 30850,
   "coa_out": 52938,
-  "other": 5548,
-  "npc": "https://admissions.uiowa.edu/finances/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5548
  },
  {
   "n": "University of Kansas",
@@ -3238,14 +3238,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://ku.edu",
+  "npc": "https://admissions.ku.edu/afford/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://ku.edu/",
   "coa": 30851,
   "coa_out": 49730,
-  "other": 5400,
-  "npc": "https://admissions.ku.edu/afford/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5400
  },
  {
   "n": "University of Kentucky",
@@ -3266,14 +3266,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uky.edu",
+  "npc": "https://uky.clearcostcalculator.com/student/default/netpricecalculator/survey",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uky.edu/",
   "coa": 37521,
   "coa_out": 58778,
-  "other": 6918,
-  "npc": "https://uky.clearcostcalculator.com/student/default/netpricecalculator/survey",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 6918
  },
  {
   "n": "University of Louisville",
@@ -3294,14 +3294,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.louisville.edu",
+  "npc": "https://louisville.edu/financialaid/estimate-my-costs-calculators",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.louisville.edu/",
   "coa": 35902,
   "coa_out": 52248,
-  "other": 9552,
-  "npc": "https://louisville.edu/financialaid/estimate-my-costs-calculators",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 9552
  },
  {
   "n": "University of Memphis",
@@ -3322,14 +3322,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.memphis.edu",
+  "npc": "https://www.memphis.edu/financialaid/net_price_calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.memphis.edu/",
   "coa": 30536,
   "coa_out": 35240,
-  "other": 7519,
-  "npc": "https://www.memphis.edu/financialaid/net_price_calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7519
  },
  {
   "n": "University of Missouri",
@@ -3350,14 +3350,14 @@
   "app": "Rolling admission",
   "aid": "Check the school site",
   "src": "https://admissions.missouri.edu/apply-freshmen/admission-requirements",
+  "url": "https://missouri.edu",
+  "npc": "https://financialaid.missouri.edu/cost-of-attendance/net-price-calculator/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://missouri.edu/",
   "coa": 34940,
   "coa_out": 57212,
-  "other": 4384,
-  "npc": "https://financialaid.missouri.edu/cost-of-attendance/net-price-calculator/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4384
  },
  {
   "n": "University of Missouri-St. Louis",
@@ -3378,14 +3378,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.umsl.edu",
+  "npc": "https://www.umsl.edu/sfs/calculator/index.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.umsl.edu/",
   "coa": 38167,
   "coa_out": 60231,
-  "other": 9447,
-  "npc": "https://www.umsl.edu/sfs/calculator/index.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 9447
  },
  {
   "n": "University of Nebraska",
@@ -3406,14 +3406,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.unl.edu",
+  "npc": "https://financialaid.unl.edu/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.unl.edu/",
   "coa": 28802,
   "coa_out": 48032,
-  "other": 3492,
-  "npc": "https://financialaid.unl.edu/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3492
  },
  {
   "n": "University of Nebraska Omaha",
@@ -3434,14 +3434,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.unomaha.edu",
+  "npc": "https://webapp.unomaha.edu/net-price-calculator/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.unomaha.edu/",
   "coa": 27716,
   "coa_out": 43826,
-  "other": 5428,
-  "npc": "https://webapp.unomaha.edu/net-price-calculator/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 5428
  },
  {
   "n": "University of Oklahoma",
@@ -3462,14 +3462,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.ou.edu",
+  "npc": "https://www.ou.edu/sfc/estimating-costs/net-price-calculator",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.ou.edu/",
   "coa": 33978,
   "coa_out": 52098,
-  "other": 7999,
-  "npc": "https://www.ou.edu/sfc/estimating-costs/net-price-calculator",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 7999
  },
  {
   "n": "University of Tennessee",
@@ -3490,14 +3490,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.utk.edu",
+  "npc": "https://utk.clearcostcalculator.com/student/default/netpricecalculator/survey",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.utk.edu/",
   "coa": 35410,
   "coa_out": 54854,
-  "other": 8004,
-  "npc": "https://utk.clearcostcalculator.com/student/default/netpricecalculator/survey",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 8004
  },
  {
   "n": "University of Tennessee at Martin",
@@ -3518,14 +3518,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.utm.edu",
+  "npc": "https://www.utm.edu/admissions-and-aid/financial-aid-and-scholarships/net-price-calculators.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.utm.edu/",
   "coa": 27088,
   "coa_out": 33128,
-  "other": 8390,
-  "npc": "https://www.utm.edu/admissions-and-aid/financial-aid-and-scholarships/net-price-calculators.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 8390
  },
  {
   "n": "Upper Iowa University",
@@ -3546,14 +3546,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.uiu.edu",
+  "npc": "https://uiu.edu/financial-aid/net-price-calculator.html",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.uiu.edu/",
   "coa": 36074,
   "coa_out": null,
-  "other": 5665,
-  "npc": "https://uiu.edu/financial-aid/net-price-calculator.html",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5665
  },
  {
   "n": "Vanderbilt University",
@@ -3574,14 +3574,14 @@
   "app": "Early Decision I: Nov 1. Early Decision II and Regular: Jan 1. Merit scholarship application Dec 1",
   "aid": "CSS Profile + FAFSA: Nov 1 (ED I), Jan 2 (ED II), Feb 1 (Regular)",
   "src": "https://admissions.vanderbilt.edu/apply/",
+  "url": "https://www.vanderbilt.edu",
+  "npc": "https://www.vanderbilt.edu/financialaid/net-price-calculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.vanderbilt.edu/",
   "coa": 97374,
   "coa_out": null,
-  "other": 3100,
-  "npc": "https://www.vanderbilt.edu/financialaid/net-price-calculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3100
  },
  {
   "n": "Wartburg College",
@@ -3602,14 +3602,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wartburg.edu",
+  "npc": "https://vip.wartburg.edu/finaid/npc.html",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.wartburg.edu/",
   "coa": 45120,
   "coa_out": null,
-  "other": 5410,
-  "npc": "https://vip.wartburg.edu/finaid/npc.html",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 5410
  },
  {
   "n": "Washburn University",
@@ -3630,14 +3630,14 @@
   "app": "Rolling (apply anytime)",
   "aid": "FAFSA and scholarship priority Mar 1",
   "src": "https://www.washburn.edu/apply",
+  "url": "https://www.washburn.edu",
+  "npc": "https://www.washburn.edu/netpricecalculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.washburn.edu/",
   "coa": 25326,
   "coa_out": null,
-  "other": 4189,
-  "npc": "https://www.washburn.edu/netpricecalculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4189
  },
  {
   "n": "Washington University in St. Louis",
@@ -3658,14 +3658,14 @@
   "app": "Opens Aug 1. Early Action and Early Decision I: Nov 2. Early Decision II and Regular: Jan 4",
   "aid": "FAFSA + CSS Profile: Nov 17 for early rounds; later rounds on the site",
   "src": "https://admissions.washu.edu/how-to-apply/first-year-us-applicants/",
+  "url": "https://washu.edu",
+  "npc": "https://financialaid.washu.edu/costs/cost-calculators/net-price-calculator",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://washu.edu/",
   "coa": 97995,
   "coa_out": null,
-  "other": 5063,
-  "npc": "https://financialaid.washu.edu/costs/cost-calculators/net-price-calculator",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 5063
  },
  {
   "n": "Wayne State College",
@@ -3686,14 +3686,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wsc.edu",
+  "npc": "https://www.wsc.edu/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.wsc.edu/",
   "coa": 24350,
   "coa_out": null,
-  "other": 5484,
-  "npc": "https://www.wsc.edu/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 5484
  },
  {
   "n": "Webster University",
@@ -3714,14 +3714,14 @@
   "app": "Rolling. Feb 1 priority for scholarships",
   "aid": "FAFSA priority Feb 1",
   "src": "https://webster.edu/catalog/current/undergraduate-catalog/admission.html",
+  "url": "https://www.webster.edu",
+  "npc": "https://www.webster.edu/admissions/net-price-calculator.php",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.webster.edu/",
   "coa": 54523,
   "coa_out": null,
-  "other": 9133,
-  "npc": "https://www.webster.edu/admissions/net-price-calculator.php",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 9133
  },
  {
   "n": "Western Illinois University",
@@ -3742,14 +3742,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wiu.edu",
+  "npc": "https://www.wiu.edu/student_success/financial_aid/netPriceCalculator.php",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.wiu.edu/",
   "coa": 30431,
   "coa_out": null,
-  "other": 3077,
-  "npc": "https://www.wiu.edu/student_success/financial_aid/netPriceCalculator.php",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3077
  },
  {
   "n": "Western Kentucky University",
@@ -3770,14 +3770,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wku.edu",
+  "npc": "https://tcc.ruffalonl.com/Western Kentucky University/Freshman-Students",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.wku.edu/",
   "coa": 28708,
   "coa_out": 43636,
-  "other": 3556,
-  "npc": "https://tcc.ruffalonl.com/Western Kentucky University/Freshman-Students",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 3556
  },
  {
   "n": "Westminster College (Missouri)",
@@ -3798,14 +3798,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wcmo.edu",
+  "npc": "https://www.wcmo.edu/admissions-aid/costs-financial-aid/net-price-calculator.html",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.wcmo.edu/",
   "coa": 55482,
   "coa_out": null,
-  "other": 6076,
-  "npc": "https://www.wcmo.edu/admissions-aid/costs-financial-aid/net-price-calculator.html",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 6076
  },
  {
   "n": "Wheaton College (Illinois)",
@@ -3826,14 +3826,14 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.wheaton.edu",
+  "npc": "https://www.wheaton.edu/admissions-and-aid/cost-and-financial-aid/student-financial-services/cost/net-price-calculator/",
+  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply",
   "done": false,
   "checked": null,
-  "url": "https://www.wheaton.edu/",
   "coa": 64820,
   "coa_out": null,
-  "other": 3390,
-  "npc": "https://www.wheaton.edu/admissions-and-aid/cost-and-financial-aid/student-financial-services/cost/net-price-calculator/",
-  "elig": "NCAA D3: No NCAA GPA rule. The school\u2019s own admission standards apply"
+  "other": 3390
  },
  {
   "n": "Wichita State University",
@@ -3854,14 +3854,14 @@
   "app": "Rolling admission",
   "aid": "FAFSA by Apr 1 for priority (Shocker Promise)",
   "src": "https://wichita.edu/Requirements",
+  "url": "https://www.wichita.edu",
+  "npc": "https://webapps.wichita.edu/netprice/",
+  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses",
   "done": true,
   "checked": "Dec 22, 2026",
-  "url": "https://www.wichita.edu/",
   "coa": 28478,
   "coa_out": 39143,
-  "other": 4990,
-  "npc": "https://webapps.wichita.edu/netprice/",
-  "elig": "NCAA D1: 2.3 core-course GPA in 16 approved core courses"
+  "other": 4990
  },
  {
   "n": "William Jewell College",
@@ -3882,13 +3882,13 @@
   "app": "Coming soon. Check the school site for now",
   "aid": "Coming soon. Check the school site for now",
   "src": null,
+  "url": "https://www.jewell.edu",
+  "npc": "https://www.jewell.edu/net-price-calculator",
+  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses",
   "done": false,
   "checked": null,
-  "url": "https://www.jewell.edu/",
   "coa": 37998,
   "coa_out": null,
-  "other": 4950,
-  "npc": "https://www.jewell.edu/net-price-calculator",
-  "elig": "NCAA D2: 2.2 core-course GPA in 16 approved core courses"
+  "other": 4950
  }
 ]
