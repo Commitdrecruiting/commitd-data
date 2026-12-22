@@ -258,5 +258,236 @@
   "aid": "FAFSA priority Dec 1",
   "src": "https://jewell.edu/financial-aid-services/",
   "checked": "Dec 22, 2026"
+ },
+ "University of Nebraska": {
+  "gpa": "Guaranteed with the core courses plus one of: 3.0 GPA, top half of class, or ACT 20. Test-optional",
+  "app": "Opens Aug 1. Priority (scholarships) Nov 1. Scholarship application Feb 1. Final May 1",
+  "aid": "FAFSA by Feb 1 for the full aid offer. Priority May 1",
+  "src": "https://admissions.unl.edu/apply/admission-checklist",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Nebraska Omaha": {
+  "gpa": "Core courses plus one of: 3.0 GPA, top half of class, ACT 20, or SAT 1040",
+  "app": "Rolling. Scholarship priority Feb 1",
+  "aid": "FAFSA priority May 1",
+  "src": "https://www.unomaha.edu/admissions/undergraduate/first-year-requirements.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Nebraska Wesleyan University": {
+  "gpa": "Standards: 3.0 GPA or ACT 20. Below that, reviewed individually. No test needed with a 3.5+ GPA",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://nebrwesleyan.edu/about-nwu/policies/admission-requirements-traditional-students",
+  "checked": "Dec 22, 2026"
+ },
+ "Wayne State College": {
+  "gpa": "High school graduation",
+  "app": "Apply by May 1 to guarantee admission-based scholarships",
+  "aid": "FAFSA priority Apr 1",
+  "src": "https://www.wsc.edu/financial-aid",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Oklahoma": {
+  "gpa": "Every application reviewed individually. Test-optional",
+  "app": "Opens Aug 1. Early Action Nov 1. Scholarship deadline Dec 15. Final Feb 1",
+  "aid": "FAFSA priority Dec 15",
+  "src": "https://www.ou.edu/admissions/apply/freshman/faq",
+  "checked": "Dec 22, 2026"
+ },
+ "Oral Roberts University": {
+  "gpa": "2.6 GPA (or ACT 20 / SAT 1030). Test-optional",
+  "app": "Check the school site",
+  "aid": "Apply and file the FAFSA by Feb 15 for priority",
+  "src": "https://oru.edu/admissions/complete-enrollment/application-checklist/freshmen-application-checklist.php",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Central Oklahoma": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "No admission deadline. Scholarship priority Feb 1",
+  "aid": "Check the school site",
+  "src": "https://uco.teamdynamix.com/TDClient/2558/OneStopPortal/KB/Article/112673/What-scholarships-do-you-offer-and-how-do-I-apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Northeastern State University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Honors scholarships Feb 1",
+  "aid": "Check the school site",
+  "src": "https://nsuok.edu/_resources/documents/7000-2_EM_Tahlequah%20Viewbook%20-%20Mini%20-%202023%20Web%20Accessible.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "East Central University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Apply by Feb 1 for all scholarships",
+  "aid": "Check the school site",
+  "src": "https://ecok.edu/future-students/Viewbook_2025-26_Final_accessible.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Southeastern Oklahoma State University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "General scholarship application Aug 1",
+  "aid": "Check the school site",
+  "src": "https://www.se.edu/financial-aid/incoming-freshman/",
+  "checked": "Dec 22, 2026"
+ },
+ "Southwestern Oklahoma State University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Be fully admitted by Mar 1 for freshman scholarships (Oklahoma residents)",
+  "aid": "Check the school site",
+  "src": "https://swosu.edu/paying-for-swosu/scholarships-grants/scholarships-overview/academic.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Northwestern Oklahoma State University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Freshman scholarship application: best by Mar 31, final May 15",
+  "aid": "Check the school site",
+  "src": "https://nwosu.edu/apply-for-admission/incoming-freshmen",
+  "checked": "Dec 22, 2026"
+ },
+ "Cameron University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Priority (applications and scholarships) Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.cameron.edu/catalog/undergraduate/admissions-academic-financial-student-programs-and-services/admissions-information",
+  "checked": "Dec 22, 2026"
+ },
+ "Rogers State University": {
+  "gpa": "Oklahoma regional-university rule: ACT 20 / SAT 1030, or 2.7 GPA + top half of class, or 2.7 GPA in core courses",
+  "app": "Be admitted by Mar 1 for automatic scholarships",
+  "aid": "FAFSA priority Mar 1",
+  "src": "https://rsu.edu/financial-aid",
+  "checked": "Dec 22, 2026"
+ },
+ "Oklahoma Baptist University": {
+  "gpa": "3.0 GPA or top half of class",
+  "app": "Full-tuition scholarship materials by Dec 31",
+  "aid": "Check the school site",
+  "src": "https://okbu.edu/admissions/requirements.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Arkansas State University": {
+  "gpa": "2.3 GPA (grades 9-11) plus minimum test scores",
+  "app": "Most scholarships Jul 1",
+  "aid": "Check the school site",
+  "src": "https://astate.edu/a/recruitment/counselor-connection",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Central Arkansas": {
+  "gpa": "2.5 GPA with ACT 17, or 3.0 GPA test-optional",
+  "app": "Your admission application is also your scholarship application",
+  "aid": "Check the school site",
+  "src": "https://uca.edu/admissions/apply/freshman/",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Arkansas at Pine Bluff": {
+  "gpa": "Check the school site",
+  "app": "Scholarship priority Dec 1. Final Mar 1",
+  "aid": "Check the school site",
+  "src": "https://uapb.edu/wp-content/uploads/2023/07/Scholarships-List.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Arkansas Tech University": {
+  "gpa": "Check the school site",
+  "app": "Scholarship priority Dec 1. Final Feb 1. Fall priority application Aug 1",
+  "aid": "Check the school site",
+  "src": "https://atu.edu/scholarships/policies.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Henderson State University": {
+  "gpa": "Check the school site",
+  "app": "Scholarship priority Mar 1",
+  "aid": "Check the school site",
+  "src": "https://hsu.edu/future-students/financial-aid/academic-scholarships/first-time-freshman-scholarship-guide/",
+  "checked": "Dec 22, 2026"
+ },
+ "Southern Arkansas University": {
+  "gpa": "2.3 GPA (test waived with the minimum GPA)",
+  "app": "One scholarship application covers every academic award",
+  "aid": "Check the school site",
+  "src": "https://web.saumag.edu/admissions/apply/standards/",
+  "checked": "Dec 22, 2026"
+ },
+ "Ouachita Baptist University": {
+  "gpa": "Three pathways: GPA, class rank, or test score",
+  "app": "Fall application and documents by Jul 31",
+  "aid": "Check the school site",
+  "src": "https://athletics.obu.edu/registrar/admissions-information.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Hendrix College": {
+  "gpa": "No minimum published",
+  "app": "Early Action I Nov 15. Early Action II Feb 1. Regular after Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.hendrix.edu/Apply/",
+  "checked": "Dec 22, 2026"
+ },
+ "Lyon College": {
+  "gpa": "Below a 3.0 GPA, reviewed individually",
+  "app": "Rolling. Final deadline two weeks before classes start",
+  "aid": "Check the school site",
+  "src": "https://catalog.lyon.edu/node/4832",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Arkansas at Monticello": {
+  "gpa": "Check the school site",
+  "app": "Early action / scholarship deadline Dec 1",
+  "aid": "Check the school site",
+  "src": "https://uamont.edu/_payton/application-requirements/transfer-students.html",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Arkansas-Fort Smith": {
+  "gpa": "Check the school site",
+  "app": "Scholarship priority Nov 15",
+  "aid": "Check the school site",
+  "src": "https://www.uafs.edu/student-life/student-family-programs/parents-families.php",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Iowa": {
+  "gpa": "Regent Admission Index (GPA, test score, core courses). Test-optional",
+  "app": "Rolling. Early Action early November. Merit scholarships early February",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://admissions.uiowa.edu/admitted-students",
+  "checked": "Dec 22, 2026"
+ },
+ "Wartburg College": {
+  "gpa": "Admission: ACT 19, 2.5 GPA, top half of class",
+  "app": "Check the school site",
+  "aid": "FAFSA by Nov 1 for priority",
+  "src": "https://www.wartburg.edu/timeline",
+  "checked": "Dec 22, 2026"
+ },
+ "Coe College": {
+  "gpa": "Test-optional with a 3.0+ GPA",
+  "app": "Early Decision Nov 15. Early Action Dec 10. Regular Mar 1",
+  "aid": "FAFSA priority Mar 1",
+  "src": "https://www.coe.edu/admission/first-year-students/dates-deadlines",
+  "checked": "Dec 22, 2026"
+ },
+ "Cornell College": {
+  "gpa": "Check the school site",
+  "app": "Priority Dec 1. Regular Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.cornellcollege.edu/Admissions/resources-counselors/index.shtml",
+  "checked": "Dec 22, 2026"
+ },
+ "Luther College": {
+  "gpa": "Check the school site",
+  "app": "Opens Aug 1. Rolling",
+  "aid": "FAFSA priority Mar 15",
+  "src": "https://www.luther.edu/?p=84",
+  "checked": "Dec 22, 2026"
+ },
+ "Loras College": {
+  "gpa": "Admitted automatically with a 2.75 weighted GPA",
+  "app": "Rolling. Dec 1 for priority scholarships",
+  "aid": "FAFSA priority Mar 15",
+  "src": "https://loras.edu/undergraduate-admission/",
+  "checked": "Dec 22, 2026"
+ },
+ "Buena Vista University": {
+  "gpa": "Check the school site",
+  "app": "Check the school site",
+  "aid": "FAFSA priority May 1",
+  "src": "https://educate.iowa.gov/higher-ed/financial-aid/college-priority-deadlines",
+  "checked": "Dec 22, 2026"
  }
 }
