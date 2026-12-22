@@ -685,5 +685,229 @@
   "aid": "Check the school site",
   "src": "https://catalog.principiacollege.edu/admissions-finances/general-requirements-for-admissions",
   "checked": "Dec 22, 2026"
+ },
+ "University of Kentucky": {
+  "gpa": "Selective review. Test-optional",
+  "app": "Early Action Dec 1 (scholarships and honors). Regular Feb 15",
+  "aid": "Check the school site",
+  "src": "https://admission.uky.edu/freshman/admission-checklist",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Louisville": {
+  "gpa": "Varies by program (weighted GPA). Test-optional",
+  "app": "Rolling. Priority Feb 15. Competitive scholarships Dec 1",
+  "aid": "Check the school site",
+  "src": "https://louisville.edu/admissions/apply/i-am-a-first-time-freshman",
+  "checked": "Dec 22, 2026"
+ },
+ "Western Kentucky University": {
+  "gpa": "2.0 unweighted GPA minimum. Tests not needed with 2.5+",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://catalog.wku.edu/undergraduate/enrolling/admission/",
+  "checked": "Dec 22, 2026"
+ },
+ "Eastern Kentucky University": {
+  "gpa": "2.5 unweighted GPA (standard). 2.0-2.49 for Success First admission",
+  "app": "Fall deadline Aug 1. Merit scholarships: admitted by Mar 1",
+  "aid": "FAFSA priority Nov 1",
+  "src": "https://www.eku.edu/admissions/",
+  "checked": "Dec 22, 2026"
+ },
+ "Murray State University": {
+  "gpa": "2.75 unweighted GPA (no test needed). 2.0-2.74 holistic review",
+  "app": "Rolling. Scholarship application Feb 1 (Dec 1 for Presidential Fellowship)",
+  "aid": "FAFSA with the scholarship application by Feb 1",
+  "src": "https://www.murraystate.edu/admissions/scholarships/freshmen.aspx",
+  "checked": "Dec 22, 2026"
+ },
+ "Morehead State University": {
+  "gpa": "2.5 unweighted GPA (unconditional). 2.0-2.49 conditional with a learning contract",
+  "app": "No deadline for most programs. Scholarships Mar 15",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/morehead-state-university",
+  "checked": "Dec 22, 2026"
+ },
+ "Northern Kentucky University": {
+  "gpa": "2.0 unweighted GPA minimum (2.0-2.49 enters the Pathfinders Program)",
+  "app": "Early Action Jan 15. Scholarships Feb 15. Final Jul 1",
+  "aid": "Check the school site",
+  "src": "https://www.kheaa.com/web/resources/pubs/gettingin/northernkentuckyuniversity.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Bellarmine University": {
+  "gpa": "Usually at least 2.5. Test-optional",
+  "app": "Early Action Nov 1. Honors scholarships Dec 1. Priority Feb 1. Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/bellarmine-university/",
+  "checked": "Dec 22, 2026"
+ },
+ "Centre College": {
+  "gpa": "No set minimum. Holistic. Test-optional",
+  "app": "Early Decision I Nov 1. Early Action Nov 15. Early Decision II Jan 15. Regular Feb 1",
+  "aid": "Aid forms by your application plan deadline",
+  "src": "https://www.centre.edu/apply/deadlines-important-dates",
+  "checked": "Dec 22, 2026"
+ },
+ "Transylvania University": {
+  "gpa": "No set minimum. Test-optional (graded paper instead)",
+  "app": "Early Action I Oct 31. Early Action II Dec 1 (Premier Scholarships). Regular Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.transy.edu/admission/counselors/",
+  "checked": "Dec 22, 2026"
+ },
+ "Berea College": {
+  "gpa": "Selective. Families must show financial need. Interview",
+  "app": "Early Action I Nov 15. Early Action II Jan 31. Regular Mar 31",
+  "aid": "FAFSA required to apply",
+  "src": "https://berea.smartcatalogiq.com/current/catalog/admissions-and-financial-aid/admissions/applying-as-a-freshman",
+  "checked": "Dec 22, 2026"
+ },
+ "Kentucky State University": {
+  "gpa": "2.0 unweighted GPA. Tests not required for admission",
+  "app": "Check the school site",
+  "aid": "Check the school site",
+  "src": "https://kysu.edu/student-success-and-retention/admissions/faq.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Asbury University": {
+  "gpa": "2.5 GPA minimum",
+  "app": "Rolling (May 1 preferred). Scholarship competition Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.kheaa.com/web/resources/pubs/gettingin/asburyuniversity.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Kentucky Wesleyan College": {
+  "gpa": "2.5 weighted GPA minimum. Tests optional",
+  "app": "Rolling. Apply in the fall of senior year",
+  "aid": "Check the school site",
+  "src": "https://www.kheaa.com/web/resources/pubs/arts/kentuckywesleyancollege.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Spalding University": {
+  "gpa": "Automatic with a 2.0 GPA (2.0-2.49 through the Eagle Scholar path). No test needed with 3.0+",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://catalog.spalding.edu/2026?id=1338",
+  "checked": "Dec 22, 2026"
+ },
+ "Thomas More University": {
+  "gpa": "Test-optional. Decision in about 3 days",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.thomasmore.edu/admissions/admissions-requirements/",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Tennessee": {
+  "gpa": "Selective. Admitted middle 50% core weighted GPA about 4.07-4.50",
+  "app": "Early Action Nov 1 (done by Nov 15). Regular Dec 15",
+  "aid": "Check the school site",
+  "src": "https://admissions.utk.edu/important-dates-and-deadlines",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Memphis": {
+  "gpa": "ACT or SAT score required. Scholarships start at 3.0 GPA + ACT 25",
+  "app": "Fall deadline Jul 1. Scholarship priority Dec 1",
+  "aid": "Aid priority Mar 1",
+  "src": "https://www.memphis.edu/admissions/landing/membound-parents.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Middle Tennessee State University": {
+  "gpa": "Guaranteed with a 3.0 GPA, or ACT 22, or 2.7 GPA + ACT 19",
+  "app": "Rolling. Guaranteed scholarships: all materials by Dec 1",
+  "aid": "Check the school site",
+  "src": "https://www.mtsu.edu/how-to-apply/undergraduate/",
+  "checked": "Dec 22, 2026"
+ },
+ "Tennessee Tech University": {
+  "gpa": "3.0 GPA, or 2.5 GPA + a qualifying test score",
+  "app": "Fall deadline Aug 1. Scholarship application Dec 15",
+  "aid": "FAFSA by Jan 15 recommended (scholarships)",
+  "src": "https://www.tntech.edu/scholarships/scholarship-timeline.php",
+  "checked": "Dec 22, 2026"
+ },
+ "East Tennessee State University": {
+  "gpa": "2.3 GPA, or ACT 17 / SAT 920",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.etsu.edu/admissions/policies/admissions-faq.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Austin Peay State University": {
+  "gpa": "2.85 GPA (or a qualifying test score) for regular admission",
+  "app": "Rolling. Apply as early as possible",
+  "aid": "Check the school site",
+  "src": "https://www.apsu.edu/admissions/admission-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Tennessee at Martin": {
+  "gpa": "3.0 GPA + ACT 19 (other combos too). ACT or SAT required",
+  "app": "Rolling. Scholarship Aviator Oct 1 to Feb 1",
+  "aid": "Check the school site",
+  "src": "https://www.utm.edu/admissions/freshman.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Belmont University": {
+  "gpa": "No set minimum. Test-optional",
+  "app": "Early Action I Nov 1 (top scholarships). Early Action II Dec 1. Regular Mar 1",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://www.belmont.edu/parents/prospective/index.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Lipscomb University": {
+  "gpa": "No set minimum. Test-optional",
+  "app": "Early Action I Oct 15. Early Action II Nov 15. Priority scholarships Dec 1",
+  "aid": "Check the school site",
+  "src": "https://www.lipscomb.edu/apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Sewanee: The University of the South": {
+  "gpa": "No set minimum. Holistic. Test-optional",
+  "app": "Early Decision I Nov 15. Early Action Dec 1. Early Decision II Jan 15. Regular Feb 1",
+  "aid": "Need-based aid deadline matches your application plan",
+  "src": "https://new.sewanee.edu/admission-aid/application-process/application-options-deadlines/",
+  "checked": "Dec 22, 2026"
+ },
+ "Union University": {
+  "gpa": "2.0 core GPA + ACT 18 / SAT 960. Test-optional review with 3.0+",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://www.uu.edu/Admissions/undergraduate/requirements.cfm",
+  "checked": "Dec 22, 2026"
+ },
+ "Lee University": {
+  "gpa": "2.0 high school GPA. Test-optional",
+  "app": "Rolling",
+  "aid": "FAFSA by Dec 1 (early action for aid)",
+  "src": "https://www.leeuniversity.edu/admissions/admissions-requirements/",
+  "checked": "Dec 22, 2026"
+ },
+ "Maryville College": {
+  "gpa": "Check the school site",
+  "app": "Opens Aug 1. Early Action Oct 15. Then regular round",
+  "aid": "Check the school site",
+  "src": "https://www.maryvillecollege.edu/?p=176",
+  "checked": "Dec 22, 2026"
+ },
+ "Trevecca Nazarene University": {
+  "gpa": "2.5 GPA guide. Test-optional based on GPA",
+  "app": "Fall deadline Aug 1",
+  "aid": "Check the school site",
+  "src": "https://trevecca.smartcatalogiq.com/en/2022-2023/university-catalog/admissions/admission-policies-and-requirements",
+  "checked": "Dec 22, 2026"
+ },
+ "Christian Brothers University": {
+  "gpa": "Test-optional (self-reported GPA)",
+  "app": "Priority Nov 1 (decision by Nov 15). Rolling after",
+  "aid": "Check the school site",
+  "src": "https://www.cbu.edu/?p=834",
+  "checked": "Dec 22, 2026"
+ },
+ "Dominican University": {
+  "gpa": "2.7 GPA guide (core courses count most). Test-optional",
+  "app": "Rolling",
+  "aid": "Check the school site",
+  "src": "https://dom.edu/sites/default/files/2025-02/EMM_Dominican%20_University_Admission_Policy_2025.pdf",
+  "checked": "Dec 22, 2026"
  }
 }
