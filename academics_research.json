@@ -139,5 +139,124 @@
   "aid": "FAFSA priority Feb 1",
   "src": "https://webster.edu/catalog/current/undergraduate-catalog/admission.html",
   "checked": "Dec 22, 2026"
+ },
+ "University of Kansas": {
+  "gpa": "Assured with a 3.25 GPA, or a 2.0 GPA plus ACT 21 / SAT 1060. Test-optional",
+  "app": "Rolling. Freshman scholarship deadline Dec 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://admissions.ku.edu/apply",
+  "checked": "Dec 22, 2026"
+ },
+ "Saint Louis University": {
+  "gpa": "No minimum published. Test-optional",
+  "app": "Early Decision I in early November. Early Action Dec 1. Early Decision II Jan 16. Regular after that. Scholarship priority Dec 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://www.slu.edu/admission/freshman/deadlines.php",
+  "checked": "Dec 22, 2026"
+ },
+ "Southeast Missouri State University": {
+  "gpa": "Check the school site. Test-optional for admission and scholarships",
+  "app": "Rolling. Admission and scholarship guarantee deadline Mar 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://semo.edu/student-support/financial-services/financial-aid/se-scholarships-2027",
+  "checked": "Dec 22, 2026"
+ },
+ "Lindenwood University": {
+  "gpa": "Every application reviewed individually. Test-optional",
+  "app": "Rolling. No application fee",
+  "aid": "Missouri FAFSA priority Feb 1",
+  "src": "https://www.lindenwood.edu/admissions/",
+  "checked": "Dec 22, 2026"
+ },
+ "Emporia State University": {
+  "gpa": "Assured with a 2.25 unweighted GPA, or ACT 21",
+  "app": "Rolling. Scholarship application priority Dec 1",
+  "aid": "Check the school site",
+  "src": "https://www.emporia.edu/admissions-costs/admissions-and-costs",
+  "checked": "Dec 22, 2026"
+ },
+ "Newman University": {
+  "gpa": "No minimum published on the school site",
+  "app": "Rolling. No application fee",
+  "aid": "Check the school site",
+  "src": "https://www.commonapp.org/explore/newman-university",
+  "checked": "Dec 22, 2026"
+ },
+ "Missouri Southern State University": {
+  "gpa": "Admitted with one of these: 2.25 GPA, ACT 21 / SAT 1060, or top half of class",
+  "app": "Check the school site",
+  "aid": "FAFSA by Feb 1 for some scholarships",
+  "src": "https://www.mssu.edu/admissions/files/Admissions Guide 2026 Web.pdf",
+  "checked": "Dec 22, 2026"
+ },
+ "Missouri University of Science and Technology": {
+  "gpa": "Core-course requirements, then every application reviewed individually. Test-optional",
+  "app": "Rolling. Scholarship priority Dec 1. Final scholarship deadline Feb 1",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://futurestudents.mst.edu/admissions/first-timefreshmen/",
+  "checked": "Dec 22, 2026"
+ },
+ "Missouri Western State University": {
+  "gpa": "Admitted with a 2.5 GPA. Below that, a GPA and ACT scale applies",
+  "app": "Rolling. Scholarship application Feb 1",
+  "aid": "Missouri aid priority Feb 1. School aid priority Apr 1",
+  "src": "https://www.missouriwestern.edu/finaid/applying-for-aid/",
+  "checked": "Dec 22, 2026"
+ },
+ "Northwest Missouri State University": {
+  "gpa": "Test-optional. Check the school site for GPA rules",
+  "app": "Rolling (no deadline). Apply by May 1 to guarantee automatic scholarships",
+  "aid": "FAFSA by Feb 1 for the Northwest Promise",
+  "src": "https://www.nwmissouri.edu/admissions/first-year/apply.htm",
+  "checked": "Dec 22, 2026"
+ },
+ "University of Missouri-St. Louis": {
+  "gpa": "No single minimum. Uses the University of Missouri core-GPA or class-rank scale. Test-optional",
+  "app": "Rolling. Scholarship application Jan 1",
+  "aid": "FAFSA by Feb 1",
+  "src": "https://www.umsl.edu/admissions/faqs.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Lincoln University (Missouri)": {
+  "gpa": "Check the school site",
+  "app": "Fall priority deadline Jun 1. Final deadline Jul 1",
+  "aid": "FAFSA priority Jul 1",
+  "src": "https://www.lincolnu.edu/new-students/index.html",
+  "checked": "Dec 22, 2026"
+ },
+ "Drury University": {
+  "gpa": "Pick an admission pathway: a test score or an essay",
+  "app": "Rolling. Apply by Feb 1 for most scholarships",
+  "aid": "FAFSA by Jan 15 recommended. Missouri grant deadline Feb 1",
+  "src": "https://www.drury.edu/admission/faq-frequently-asked-questions/",
+  "checked": "Dec 22, 2026"
+ },
+ "Maryville University": {
+  "gpa": "2.5 GPA. Tests not required",
+  "app": "Rolling (no deadline)",
+  "aid": "FAFSA by Mar 1 for the most aid",
+  "src": "https://maryville.edu/about/frequently-asked-questions-faq",
+  "checked": "Dec 22, 2026"
+ },
+ "Rockhurst University": {
+  "gpa": "No minimum published. Test-optional",
+  "app": "Rolling. Priority Dec 1. Apply before Jan 1 for the full-tuition Trustees' Scholarship",
+  "aid": "FAFSA priority Feb 1",
+  "src": "https://www.rockhurst.edu/freshman/faqs",
+  "checked": "Dec 22, 2026"
+ },
+ "Southwest Baptist University": {
+  "gpa": "Listed requirements: 2.5 GPA and ACT 21 / SAT 1060. Check the school site",
+  "app": "Check the school site",
+  "aid": "FAFSA by Feb 1 recommended",
+  "src": "https://www.sbuniv.edu/admissions/chp-admissions.php",
+  "checked": "Dec 22, 2026"
+ },
+ "William Jewell College": {
+  "gpa": "No minimum published. No test required",
+  "app": "Check the school site",
+  "aid": "FAFSA priority Dec 1",
+  "src": "https://jewell.edu/financial-aid-services/",
+  "checked": "Dec 22, 2026"
  }
 }
