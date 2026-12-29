@@ -1,0 +1,38 @@
+University of the Ozarks (AR) -> 107558 University of the Ozarks
+Greenville University (IL) -> 145372 Greenville University
+College of the Ozarks (MO) -> 178697 College of the Ozarks
+Columbia College (Missouri) (MO) -> NOT FOUND, add its ID to academics_ids.json
+Evangel University (MO) -> 177339 Evangel University
+Hannibal-LaGrange University (MO) -> 177542 Hannibal-LaGrange University
+Harris-Stowe State University (MO) -> 177551 Harris-Stowe State University
+Mission University (MO) -> 176664 Mission University
+Missouri Baptist University (MO) -> 178244 Missouri Baptist University
+William Woods University (MO) -> 179964 William Woods University
+Benedictine College (KS) -> 154712 Benedictine College
+Central Christian College of Kansas (KS) -> 154855 Central Christian College of Kansas
+Friends University (KS) -> 155089 Friends University
+Hesston College (KS) -> NOT FOUND, add its ID to academics_ids.json
+Kansas Wesleyan University (KS) -> 155414 Kansas Wesleyan University
+McPherson College (KS) -> 155511 McPherson College
+MidAmerica Nazarene University (KS) -> 155520 MidAmerica Nazarene University
+Ottawa University (KS) -> 155627 Ottawa University-Ottawa
+University of Saint Mary (KS) -> 155812 University of Saint Mary
+Southwestern College (Kansas) (KS) -> NOT FOUND, add its ID to academics_ids.json
+Tabor College (KS) -> 155973 Tabor College
+Concordia University Nebraska (NE) -> 180984 Concordia University-Nebraska
+Doane University (NE) -> 181020 Doane University
+Midland University (NE) -> 181330 Midland University
+Peru State College (NE) -> 181534 Peru State College
+York University (Nebraska) (NE) -> NOT FOUND, add its ID to academics_ids.json
+Briar Cliff University (IA) -> 152992 Briar Cliff University
+Dordt University (IA) -> 153250 Dordt University
+Grand View University (IA) -> 153375 Grand View University
+Northwestern College (Iowa) (IA) -> NOT FOUND, add its ID to academics_ids.json
+University of St. Francis (Illinois) (IL) -> NOT FOUND, add its ID to academics_ids.json
+Saint Xavier University (IL) -> 148627 Saint Xavier University
+Campbellsville University (KY) -> 156365 Campbellsville University
+University of the Cumberlands (KY) -> 156541 University of the Cumberlands
+Lindsey Wilson University (KY) -> 157216 Lindsey Wilson University
+Midway University (KY) -> 157377 Midway University
+University of Pikeville (KY) -> 157535 University of Pikeville
+Bethel University (Tennessee) (TN) -> NOT FOUND, add its ID to academics_ids.json
