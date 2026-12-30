@@ -48,3 +48,10 @@ Cumberland University (TN) -> 219949 Cumberland University
 Freed-Hardeman University (TN) -> 220215 Freed-Hardeman University
 Milligan University (TN) -> 486901 Milligan University
 University of Tennessee Southern (TN) -> 220701 The University of Tennessee Southern
+Columbia College (Missouri) (MO) -> NOT FOUND, add its ID to academics_ids.json
+Hesston College (KS) -> NOT FOUND, add its ID to academics_ids.json
+Southwestern College (Kansas) (KS) -> NOT FOUND, add its ID to academics_ids.json
+York University (Nebraska) (NE) -> NOT FOUND, add its ID to academics_ids.json
+Northwestern College (Iowa) (IA) -> NOT FOUND, add its ID to academics_ids.json
+University of St. Francis (Illinois) (IL) -> NOT FOUND, add its ID to academics_ids.json
+Bethel University (Tennessee) (TN) -> NOT FOUND, add its ID to academics_ids.json
