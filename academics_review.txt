@@ -66,3 +66,10 @@ Mid-America Christian University (OK) -> 245953 Mid-America Christian University
 Oklahoma City University (OK) -> 207458 Oklahoma City University
 Oklahoma Wesleyan University (OK) -> 206835 Oklahoma Wesleyan University
 Roosevelt University (IL) -> 148487 Roosevelt University
+Columbia College (Missouri) (MO) -> NOT FOUND, add its ID to academics_ids.json
+Hesston College (KS) -> NOT FOUND, add its ID to academics_ids.json
+Southwestern College (Kansas) (KS) -> NOT FOUND, add its ID to academics_ids.json
+York University (Nebraska) (NE) -> NOT FOUND, add its ID to academics_ids.json
+Northwestern College (Iowa) (IA) -> NOT FOUND, add its ID to academics_ids.json
+University of St. Francis (Illinois) (IL) -> NOT FOUND, add its ID to academics_ids.json
+Bethel University (Tennessee) (TN) -> NOT FOUND, add its ID to academics_ids.json
